@@ -1,0 +1,33 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "f36215d6-9b2b-4059-9758-81927bf657cb",
+  "titulo": "Certidão Positiva com Efeito de Negativa: Como a Empresa com Dívida Consegue a Certidão Mesmo Devendo (2026)",
+  "situacaoNoWix": "UNPUBLISHED",
+  "rodadas": 2,
+  "rodada1": "REPROVADO (K2: palavra-chave fora do 1º parágrafo), corrigido",
+  "estatisticas": {
+    "palavras": 2547,
+    "variacaoRitmoFrases": 0.58,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "A boa notícia é que",
+      "Este artigo/guia foi escrito para",
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 37,
+    "h2": 11,
+    "perguntasFaq": 7,
+    "linksInternos": 3,
+    "ocorrenciasPalavraChave": 12,
+    "citacoesJuridicas": 2
+  },
+  "bloqueios": [],
+  "avisos": [],
+  "citacoesDetectadas": [
+    "Lei 6.830/1980",
+    "Lei Complementar 236/2026"
+  ],
+  "verificacoes": 59,
+  "aprovadas": 59
+}

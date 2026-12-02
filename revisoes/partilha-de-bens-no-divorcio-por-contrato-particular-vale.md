@@ -10,19 +10,32 @@ Se você está se divorciando e tem imóveis, quotas de empresa ou aplicações 
 
 ## Partilha de Bens no Divórcio por Contrato Particular Vale? A Resposta Curta
 
-A resposta curta é: não é seguro contar com ele. Se alguém lhe disse que a partilha de bens no divórcio por contrato particular vale em qualquer caso, vale conferir o que a lei exige. Um acordo assinado pelos dois, com firma reconhecida ou até com testemunhas, mostra o que o casal combinou. Mas o que decide se a divisão protege o patrimônio é a forma que a lei exige, e para os bens mais importantes essa forma não é o papel particular.
+A resposta curta é: não, e a pergunta já chegou ao Superior Tribunal de Justiça. Para os bens adquiridos durante o casamento, o STJ decidiu em março de 2026 que a partilha se faz por escritura pública ou por ação judicial, e que o papel particular não é admitido. Se alguém lhe disse que a partilha de bens no divórcio por contrato particular vale em qualquer caso, vale conferir essa decisão, que explicamos mais abaixo. Um acordo assinado pelos dois, com firma reconhecida ou até com testemunhas, mostra o que o casal combinou. Mas o que decide se a divisão protege o patrimônio é a forma que a lei exige.
 
 Isso não quer dizer que o acordo caseiro seja inútil. Ele serve como ponto de partida, como minuta do que as duas partes querem. O problema surge quando o casal trata a minuta como se fosse a divisão pronta e deixa de dar o passo seguinte.
 
-Quando o assunto chega à Justiça, o resultado é incerto, e é essa incerteza que queremos evitar. Quem tem patrimônio a proteger não deveria depender de uma discussão futura sobre se o papel valia ou não.
+O efeito prático é este: sendo o papel nulo, qualquer dos dois pode procurar a Justiça e pedir a partilha de novo, mesmo depois de anos. Quem tem patrimônio a proteger não deveria conviver com essa porta aberta.
 
 ## O Que a Lei Diz Sobre a Forma da Partilha
 
-Dois dispositivos ajudam a entender o desenho. O primeiro trata da forma de dividir quando o divórcio é de comum acordo. O art. 733 do [Código de Processo Civil](https://normas.leg.br/?urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2015-03-16%3B13105%21art733) permite que o divórcio consensual seja feito por **escritura pública**, em cartório, da qual constam as disposições do art. 731, entre elas a descrição e a partilha dos bens comuns. Isso vale quando não há nascituro nem filhos incapazes e os requisitos legais estão cumpridos. A escritura exige advogado ou defensor público assistindo as partes e dispensa homologação do juiz. Quem prefere ou precisa, segue pelo caminho da ação judicial.
+Dois dispositivos ajudam a entender o desenho. O primeiro trata da forma de dividir quando o divórcio é de comum acordo. O art. 733 do [Código de Processo Civil](https://normas.leg.br/?urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2015-03-16%3B13105%21art733) permite que o divórcio consensual seja feito por **escritura pública**, em cartório, da qual constam as disposições do art. 731, entre elas a descrição e a partilha dos bens comuns. Isso vale, em regra, quando não há nascituro nem filhos incapazes e os requisitos legais estão cumpridos. A escritura exige advogado ou defensor público assistindo as partes e dispensa homologação do juiz. Quem prefere ou precisa, segue pelo caminho da ação judicial. E, se os dois não chegarem a acordo sobre os bens, o divórcio pode ser concedido antes e a partilha vem depois, na Justiça (art. 731, parágrafo único, do CPC, e art. 1.581 do Código Civil).
 
 O segundo trata dos imóveis. O art. 108 do [Código Civil](https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf) diz que, salvo lei em contrário, a escritura pública é essencial à validade dos negócios que transferem direitos sobre imóveis de valor superior a 30 vezes o maior salário mínimo vigente. Em linguagem clara: para passar um apartamento de um ex-cônjuge para o outro, o papel particular, em regra, não basta.
 
-Há ainda uma regra geral. O art. 104 do Código Civil inclui a forma prescrita em lei entre os requisitos de validade do negócio jurídico, e o art. 107 diz que a forma só é exigida quando a lei a determina. O ponto, portanto, não é capricho do cartório. Para os bens de maior valor, a lei determina a forma.
+## O Que o STJ Decidiu em Março de 2026 Sobre o Papel Particular
+
+Em 3 de março de 2026, a Terceira Turma do Superior Tribunal de Justiça julgou o REsp 2.206.085/RJ, por unanimidade, com relatoria da ministra Nancy Andrighi. O acórdão foi publicado em 9 de março. A pergunta era a deste artigo: vale dividir os bens do divórcio em um instrumento particular?
+
+O caso, sem identificar ninguém, é familiar a quem atua na área. Um casal, casado pela comunhão parcial, fez o divórcio em cartório e deixou a divisão dos bens para depois. No mesmo dia, assinou um papel particular repartindo parte do patrimônio. Cerca de um ano depois, uma das partes foi à Justiça pedir a partilha, dizendo que havia bens fora do acordo. A outra sustentou que o papel bastava.
+
+O STJ disse que não. Os pontos principais:
+
+- **Só há dois caminhos.** A partilha dos bens adquiridos durante o casamento pode ser feita por ação judicial ou por escritura pública. O instrumento particular não é admitido.
+- **O papel é nulo.** Como não seguiu a forma exigida em lei, o documento não produz efeitos, e qualquer das partes pode pedir a partilha na Justiça, mesmo tendo assinado.
+- **O tempo não conserta.** O tribunal lembrou que esse tipo de nulidade não se corrige pela confirmação das partes nem pelo passar dos anos (arts. 166 e 169 do Código Civil).
+- **Imóvel pesa mais.** O acordo particular não basta para demonstrar a transmissão da propriedade, sobretudo de imóveis acima de 30 salários mínimos (art. 108 do Código Civil).
+
+Dois cuidados de leitura. Primeiro, é uma decisão de Turma do STJ, e não uma súmula nem uma tese obrigatória para todos os juízes. O próprio acórdão registra que o tema ainda não tinha decisão colegiada das Turmas de Direito Privado. Segundo, ela trata dos bens adquiridos durante o casamento e da partilha por ocasião do divórcio. Cada caso tem detalhes próprios, e é isso que a análise individual avalia. Ainda assim, quem tem patrimônio relevante não deve apostar no sentido contrário.
 
 ## Por Que o Papel Assinado em Casa Deixa o Patrimônio Exposto
 
@@ -63,7 +76,7 @@ Um cuidado importante: quando o papel já gerou efeitos, como pagamentos e mudan
 A escolha depende de três perguntas: os dois estão de acordo, há filhos menores ou incapazes, e o patrimônio é simples ou complexo.
 
 - **Acordo total, sem filhos menores ou incapazes:** escritura pública de divórcio e partilha em cartório, com advogado assistindo as partes.
-- **Acordo total, com filhos menores ou incapazes:** em regra, o caminho judicial, com exceções previstas em normas do CNJ que dependem do caso concreto.
+- **Acordo total, com filhos menores ou incapazes:** a escritura em cartório passou a ser possível, desde que guarda, convivência e alimentos já tenham sido resolvidos pela Justiça (Resolução CNJ 35/2007, alterada pela Resolução CNJ 571/2024).
 - **Acordo sobre o divórcio, sem acordo sobre os bens:** divórcio agora e ação de partilha depois, em que o juiz divide o patrimônio.
 - **Patrimônio com empresa, bens no exterior ou dívidas:** em geral, ação judicial com apuração de valores, ou uma escritura muito bem detalhada, a depender do acordo.
 
@@ -130,11 +143,11 @@ Documentos pessoais, certidão de casamento, matrículas dos imóveis, contrato 
 
 ### O ex-cônjuge pode contestar um acordo particular depois?
 
-Pode haver contestação, principalmente se o bem for imóvel ou se uma das partes se sentir prejudicada. É por isso que a forma correta ajuda a proteger os dois.
+Sim. Segundo o STJ, o instrumento particular de partilha é nulo, e qualquer das partes pode pedir a partilha na Justiça. É por isso que a forma correta protege os dois.
 
 ## Conclusão: Combinar É o Começo; Formalizar É o Que Protege
 
-A dúvida sobre se a partilha de bens no divórcio por contrato particular vale costuma nascer da melhor das intenções: resolver rápido e sem briga. Só que, para imóveis e quotas de empresa, a lei pede escritura pública ou decisão judicial, e sem isso o patrimônio fica exposto a venda travada, credores e discussões futuras.
+A dúvida sobre se a partilha de bens no divórcio por contrato particular vale costuma nascer da melhor das intenções: resolver rápido e sem briga. Só que, para imóveis e quotas de empresa, a lei e o STJ pedem escritura pública ou decisão judicial, e sem isso o patrimônio fica exposto a venda travada, credores e discussões futuras.
 
 O primeiro passo é simples: levar o acordo para uma análise antes de qualquer transferência. Em muitos casos, o que foi combinado pode ser aproveitado e formalizado sem recomeçar.
 

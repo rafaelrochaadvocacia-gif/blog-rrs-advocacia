@@ -3,25 +3,28 @@
  "nota": 100,
  "postId": "7956ee56-0d73-4d71-8f01-27fd6d578fd2",
  "titulo": "Partilha de Bens no Divórcio por Contrato Particular Vale? O Que Fazer Para Proteger o Patrimônio (2026)",
- "situacaoNoWix": "UNPUBLISHED",
  "estatisticas": {
-  "palavras": 2268,
-  "variacaoRitmoFrases": 0.53,
+  "palavras": 2633,
+  "variacaoRitmoFrases": 0.54,
   "viciosIA": 1,
   "formulasDaCasa": [
    "Em linguagem clara",
    "Na prática"
   ],
-  "palavrasRepetidasDeArtigosRecentes": 47,
-  "h2": 11,
+  "palavrasRepetidasDeArtigosRecentes": 58,
+  "h2": 12,
   "perguntasFaq": 7,
   "linksInternos": 5,
   "ocorrenciasPalavraChave": 5,
-  "citacoesJuridicas": 0
+  "citacoesJuridicas": 3
  },
  "bloqueios": [],
  "avisos": [],
- "citacoesDetectadas": [],
+ "citacoesDetectadas": [
+  "Resolução CNJ 35/2007",
+  "Resolução CNJ 571/2024",
+  "REsp 2.206.085"
+ ],
  "verificacoes": 59,
  "aprovadas": 59
 }

@@ -1,7 +1,8 @@
 [
-  {"citacao": "art. 733 do Código de Processo Civil (Lei 13.105/2015)", "url": "https://normas.leg.br/?urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2015-03-16%3B13105%21art733"},
-  {"citacao": "art. 731 do Código de Processo Civil (Lei 13.105/2015)", "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html"},
-  {"citacao": "art. 108 do Código Civil (Lei 10.406/2002)", "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf"},
-  {"citacao": "art. 104 do Código Civil (Lei 10.406/2002)", "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf"},
-  {"citacao": "art. 107 do Código Civil (Lei 10.406/2002)", "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf"}
+  {"citacao": "REsp 2.206.085/RJ (STJ, 3ª Turma, Min. Nancy Andrighi, j. 03/03/2026, DJEN 09/03/2026)", "url": "https://scon.stj.jus.br/SCON/pesquisar.jsp?livre=REsp+2206085", "obs": "Inteiro teor oficial (PDF do DJEN/CNJ, doc. VDA54670430) fornecido pelo Dr. Rafael e lido integralmente em 02/12/2026; o site do STJ bloqueia a nuvem."},
+  {"citacao": "art. 733 do CPC (Lei 13.105/2015)", "url": "https://normas.leg.br/?urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2015-03-16%3B13105%21art733", "obs": "Também transcrito no acórdão, itens 15 a 21."},
+  {"citacao": "art. 731 do CPC (Lei 13.105/2015)", "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html", "obs": "Parágrafo único citado no acórdão, item 18."},
+  {"citacao": "arts. 108, 166, 169 e 1.581 do Código Civil (Lei 10.406/2002)", "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf", "obs": "Conteúdo confirmado no acórdão, itens 17, 23 e 26."},
+  {"citacao": "Resolução CNJ 35/2007", "url": "https://atos.cnj.jus.br/atos/detalhar/179", "obs": "Citada no acórdão, itens 19 e 22."},
+  {"citacao": "Resolução CNJ 571/2024", "url": "https://atos.cnj.jus.br/atos/detalhar/5705", "obs": "Art. 34, §2º, conforme acórdão, item 22."}
 ]

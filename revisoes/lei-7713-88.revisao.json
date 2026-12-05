@@ -1,0 +1,28 @@
+{
+  "status": "APROVADO_COM_AVISOS",
+  "nota": 98,
+  "postId": "cc922afe-19c7-443c-bd60-dec6cfcd25bc",
+  "titulo": "Lei 7.713/88: O Que Diz o Artigo Que Isenta do Imposto de Renda de Quem Tem Doença Grave (2026)",
+  "situacaoNoWix": "SCHEDULED",
+  "estatisticas": {
+    "palavras": 2067,
+    "variacaoRitmoFrases": 0.58,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "O prazo corre todos os dias"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 33,
+    "h2": 12,
+    "perguntasFaq": 7,
+    "linksInternos": 5,
+    "ocorrenciasPalavraChave": 9,
+    "citacoesJuridicas": 7
+  },
+  "bloqueios": [],
+  "avisos": [
+    "S7 Slug atual: lei-7713-88 (o Wix não aceita ponto e barra do termo 'lei 7.713/88' no endereço)"
+  ],
+  "verificacoes": 54,
+  "aprovadas": 53,
+  "agendadoPara": "2026-12-07T12:00:00Z"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "citacao": "Lei 7.713/1988, art. 6º, XIV e XXI",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1988/lei-7713-22-dezembro-1988-372153-normaatualizada-pl.html",
+    "obs": "Texto compilado lido em 05/12/2026 no normas.leg.br (API pública de texto) e no Planalto (https://www.planalto.gov.br/ccivil_03/leis/l7713.htm), abertos pelo Chromium da sessão."
+  },
+  {
+    "citacao": "Lei 11.052/2004",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11052.htm",
+    "obs": "Texto lido no Planalto em 05/12/2026 (redação do inciso XIV)."
+  },
+  {
+    "citacao": "Lei 9.250/1995, art. 30",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-normaatualizada-pl.html",
+    "obs": "Art. 30 e § 1º e § 2º lidos em 05/12/2026 no Planalto (https://www.planalto.gov.br/ccivil_03/leis/l9250.htm)."
+  },
+  {
+    "citacao": "Lei 15.270/2025",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html",
+    "obs": "Art. 3º-A (redução até R$ 5.000 e até R$ 7.350) lido em 05/12/2026 no Planalto (https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm)."
+  },
+  {
+    "citacao": "Súmula 598/STJ",
+    "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=598",
+    "obs": "Enunciado conferido em captura de tela da pesquisa oficial do STJ enviada pelo Rafael em 05/12/2026 (julgada em 08/11/2017, DJe 20/11/2017). O site do STJ bloqueia acesso automatizado da nuvem."
+  },
+  {
+    "citacao": "Súmula 627/STJ",
+    "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=627",
+    "obs": "Enunciado conferido em captura de tela da pesquisa oficial do STJ enviada pelo Rafael em 05/12/2026 (julgada em 12/12/2018, DJe 17/12/2018)."
+  },
+  {
+    "citacao": "Tema 250/STJ",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=250&cod_tema_final=250",
+    "obs": "Tese firmada conferida em captura de tela da base de repetitivos do STJ enviada pelo Rafael em 05/12/2026 (rol do art. 6º, XIV, taxativo)."
+  }
+]

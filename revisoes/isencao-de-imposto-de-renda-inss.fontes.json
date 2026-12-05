@@ -1,7 +1,32 @@
 [
-  {"citacao": "Lei 7.713/1988, art. 6º, XIV e XXI", "url": "https://www2.camara.leg.br/legin/fed/lei/1988/lei-7713-22-dezembro-1988-372153-normaatualizada-pl.html", "obs": "Texto atualizado lido na Câmara dos Deputados em 04/12/2026 (planalto.gov.br bloqueado na nuvem)."},
-  {"citacao": "Lei 9.250/1995, art. 30", "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-normaatualizada-pl.html", "obs": "Texto atualizado lido na Câmara em 04/12/2026 (caput, §1º e §2º, fibrose cística)."},
-  {"citacao": "Lei 15.270/2025", "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html", "obs": "Publicação original lida na Câmara em 04/12/2026: redução do imposto (R$ 978,62 - 0,133145 x rendimentos, de R$ 5.000,01 a R$ 7.350,00) e tabela mensal."},
-  {"citacao": "Serviço oficial: Solicitar isenção do imposto de renda (Meu INSS)", "url": "https://www.gov.br/pt-br/servicos/solicitar-isencao-do-imposto-de-renda", "obs": "Página lida em 04/12/2026 (última modificação 19/08/2026)."},
-  {"citacao": "Receita Federal: moléstia grave", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/molestia-grave", "obs": "Lida em 04/12/2026; parte do conteúdo recebida por resumo, usada só para orientações gerais (data do laudo, retificação)."}
+  {
+    "citacao": "Lei 7.713/1988, art. 6º, XIV e XXI",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1988/lei-7713-22-dezembro-1988-372153-normaatualizada-pl.html",
+    "obs": "Texto atualizado lido na Câmara dos Deputados em 04/12/2026 (planalto.gov.br bloqueado na nuvem)."
+  },
+  {
+    "citacao": "Lei 9.250/1995, art. 30",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-normaatualizada-pl.html",
+    "obs": "Texto atualizado lido na Câmara em 04/12/2026 (caput, §1º e §2º, fibrose cística)."
+  },
+  {
+    "citacao": "Lei 15.270/2025",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html",
+    "obs": "Publicação original lida na Câmara em 04/12/2026: redução do imposto (R$ 978,62 - 0,133145 x rendimentos, de R$ 5.000,01 a R$ 7.350,00) e tabela mensal."
+  },
+  {
+    "citacao": "Serviço oficial: Solicitar isenção do imposto de renda (Meu INSS)",
+    "url": "https://www.gov.br/pt-br/servicos/solicitar-isencao-do-imposto-de-renda",
+    "obs": "Página lida por inteiro em 05/12/2026 (última modificação 19/08/2026)."
+  },
+  {
+    "citacao": "Receita Federal: moléstia grave",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/molestia-grave",
+    "obs": "Página lida por inteiro em 05/12/2026 pelo Chromium da sessão (data do laudo e retificação das declarações conferidas)."
+  },
+  {
+    "citacao": "Lei 15.191/2025 (tabela progressiva mensal de maio/2025)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15191.htm",
+    "obs": "Faixas e parcelas a deduzir da simulação conferidas no Planalto em 05/12/2026."
+  }
 ]

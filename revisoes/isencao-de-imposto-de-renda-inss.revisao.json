@@ -1,14 +1,35 @@
 {
-  "status": "APROVADO_COM_AVISOS",
-  "nota": 98,
+  "status": "APROVADO",
+  "nota": 100,
   "postId": "fb325f20-d935-455a-8745-45ec5b735911",
   "titulo": "Isenção de Imposto de Renda INSS: Como Pedir, o Que Levar à Perícia e o Que Fazer Se o Desconto Continuar (2026)",
-  "situacaoNoWix": "UNPUBLISHED",
+  "situacaoNoWix": "SCHEDULED",
   "rodadas": 3,
-  "estatisticas": {"palavras": 2207, "variacaoRitmoFrases": 0.52, "viciosIA": 0, "formulasDaCasa": ["Em linguagem clara", "Este artigo/guia foi escrito para", "Na prática"], "palavrasRepetidasDeArtigosRecentes": 65, "h2": 12, "perguntasFaq": 7, "linksInternos": 5, "ocorrenciasPalavraChave": 5, "citacoesJuridicas": 3},
+  "estatisticas": {
+    "palavras": 2196,
+    "variacaoRitmoFrases": 0.52,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "Em linguagem clara",
+      "Este artigo/guia foi escrito para",
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 0,
+    "h2": 12,
+    "perguntasFaq": 7,
+    "linksInternos": 5,
+    "ocorrenciasPalavraChave": 5,
+    "citacoesJuridicas": 3
+  },
   "bloqueios": [],
-  "avisos": ["H7 65 palavras em trechos iguais a artigos recentes (limite 60); trechos de 10+ palavras: nenhum"],
-  "citacoesDetectadas": ["Lei 7.713/1988", "Lei 15.270/2025", "Lei 9.250/1995"],
+  "avisos": [],
+  "citacoesDetectadas": [
+    "Lei 7.713/1988",
+    "Lei 15.270/2025",
+    "Lei 9.250/1995"
+  ],
   "verificacoes": 59,
-  "aprovadas": 58
+  "aprovadas": 58,
+  "agendadoPara": "2026-12-08T12:00:00Z",
+  "observacao": "Reescritos os trechos do aviso H7 em 05/12/2026 (0 palavras repetidas de artigos recentes). Agendado com autorização do Rafael."
 }

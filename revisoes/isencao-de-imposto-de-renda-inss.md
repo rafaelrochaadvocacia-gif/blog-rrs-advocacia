@@ -6,13 +6,13 @@ _Por Dr. Rafael Rocha, Advogado especialista em isenção de Imposto de Renda �
 
 Existe um mito comum entre aposentados e pensionistas: o de que a **isenção de imposto de renda INSS** funciona como um benefício automático, em que o diagnóstico sai, o INSS percebe e o desconto some do contracheque. Na vida real, o imposto continua sendo retido até que alguém peça, comprove a doença e a fonte pagadora aplique a isenção. E, quando o pedido emperra, ainda existe caminho.
 
-Existe saída, e ela está na própria lei. Este artigo foi escrito para aposentados e pensionistas do INSS com doença grave que ainda veem o imposto de renda no contracheque. Mostramos como o pedido é feito pelo Meu INSS, o que levar à perícia e o que fazer quando o desconto não para, inclusive como recuperar o que foi cobrado nos últimos cinco anos. Sabemos que, depois de um diagnóstico, papelada é a última coisa em que alguém quer pensar. Por isso, vamos por partes.
+Há caminho, e ele está na própria lei. Este artigo foi escrito para aposentados e pensionistas do INSS com doença grave que ainda veem o imposto de renda no contracheque. Mostramos como o pedido é feito pelo Meu INSS, o que levar à perícia e o que fazer quando o desconto não para, inclusive como recuperar o que foi cobrado nos últimos cinco anos. Sabemos que, depois de um diagnóstico, papelada é o que ninguém quer enfrentar. Por isso, vamos por partes.
 
 [[SUMARIO]]
 
 ## Isenção de Imposto de Renda INSS: O Que a Lei Diz e o Que Muda no Seu Contracheque
 
-A regra está no art. 6º, inciso XIV, da [Lei 7.713/1988](https://www2.camara.leg.br/legin/fed/lei/1988/lei-7713-22-dezembro-1988-372153-normaatualizada-pl.html). Ela isenta os proventos de aposentadoria ou reforma de quem tem certas doenças graves, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da aposentadoria. O inciso XXI leva o mesmo direito para a pensão.
+A regra está no inciso XIV do art. 6º da [Lei 7.713/1988](https://www2.camara.leg.br/legin/fed/lei/1988/lei-7713-22-dezembro-1988-372153-normaatualizada-pl.html). Ela isenta os proventos de aposentadoria ou reforma de quem tem certas doenças graves, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da aposentadoria. O inciso XXI leva o mesmo direito para a pensão.
 
 Em linguagem clara: o INSS não cria o imposto, ele apenas desconta na fonte e repassa à Receita Federal. A isenção não aumenta o valor bruto do seu benefício. Ela faz com que o imposto deixe de ser retido, e por isso o dinheiro que cai na conta fica maior. Vale para aposentadoria e pensão. Salário de quem ainda trabalha e aluguel, por exemplo, continuam tributados.
 
@@ -32,7 +32,7 @@ Pode pedir quem recebe aposentadoria ou pensão e tem uma das doenças que a lei
 - estados avançados da doença de Paget, contaminação por radiação e moléstia profissional;
 - fibrose cística (mucoviscidose), incluída pela [Lei 9.250/1995](https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-normaatualizada-pl.html).
 
-Não importa o tipo de aposentadoria (idade, tempo de contribuição ou incapacidade), e tanto faz se a doença apareceu antes ou depois da aposentadoria. Cada doença tem explicação própria no nosso [guia completo da isenção de imposto de renda por doença grave](https://www.rochaesantosadvocacia.com.br/post/advogado-para-isen%C3%A7%C3%A3o-de-imposto-de-renda-por-doen%C3%A7a-grave-guia-completo-2026-para-aposentados-pen).
+Não importa o tipo de aposentadoria (idade, tempo de contribuição ou incapacidade), e tanto faz se a doença apareceu antes ou depois da aposentadoria. Cada doença tem explicação própria no nosso [guia completo da isenção de IR por doença grave](https://www.rochaesantosadvocacia.com.br/post/advogado-para-isen%C3%A7%C3%A3o-de-imposto-de-renda-por-doen%C3%A7a-grave-guia-completo-2026-para-aposentados-pen).
 
 ## Como Pedir a Isenção Pelo Meu INSS, Passo a Passo
 
@@ -47,7 +47,7 @@ O portal informa um prazo médio de 30 a 45 dias corridos para a resposta. É um
 
 ## O Que Levar à Perícia Médica: Documentos Que Fazem Diferença
 
-A perícia confere duas coisas: se a doença do seu laudo está na lista da lei e desde quando ela existe. O art. 30 da Lei 9.250/1995 exige que a doença seja comprovada por laudo pericial emitido por serviço médico oficial da União, dos Estados, do Distrito Federal ou dos Municípios. Nas doenças passíveis de controle, o próprio serviço oficial fixa o prazo de validade do laudo.
+A perícia confere duas coisas: se a doença do seu laudo está na lista da lei e desde quando ela existe. O art. 30 da Lei 9.250/1995 pede que a doença seja comprovada com laudo pericial emitido por serviço médico oficial da União, dos Estados, do Distrito Federal ou dos Municípios. Nas doenças passíveis de controle, o próprio serviço oficial fixa o prazo de validade do laudo.
 
 Na prática, "oficial" quer dizer emitido por órgão público, e a perícia do INSS é um deles. É por isso que o pedido ao INSS costuma ser o primeiro passo. Leve, de preferência os originais:
 
@@ -76,7 +76,7 @@ No escritório, três situações aparecem com mais frequência:
 
 Em qualquer uma delas, o pedido administrativo não é o fim da estrada. Uma negativa do INSS não encerra o seu direito. Na Justiça, o juiz analisa o conjunto das provas médicas do seu caso, e não só o laudo do serviço oficial, conforme a situação.
 
-Por isso, o nosso eixo de trabalho é a via judicial. Pedimos duas coisas: que o desconto pare e que o valor cobrado volte para você. A via administrativa é mais lenta, depende de um laudo oficial e gera negativas com frequência. A judicial é o caminho mais seguro para o direito e para a restituição dos últimos cinco anos. Se o INSS já negou, leia também [isenção negada: o que fazer e como recorrer](https://www.rochaesantosadvocacia.com.br/post/isen%C3%A7%C3%A3o-de-imposto-de-renda-negada-o-que-fazer-e-como-recorrer-2026), e veja como funciona a [ação de isenção de imposto de renda](https://www.rochaesantosadvocacia.com.br/post/a%C3%A7%C3%A3o-de-isen%C3%A7%C3%A3o-de-imposto-de-renda).
+Por isso, o nosso eixo de trabalho é a via judicial. Pedimos duas coisas: parar o desconto e devolver o valor cobrado a você. A via administrativa é mais lenta, depende de um laudo oficial e gera negativas com frequência. A judicial é o caminho mais seguro para o direito e para a restituição dos últimos cinco anos. Se o INSS já negou, leia também [isenção negada: o que fazer e como recorrer](https://www.rochaesantosadvocacia.com.br/post/isen%C3%A7%C3%A3o-de-imposto-de-renda-negada-o-que-fazer-e-como-recorrer-2026), e veja como funciona a [ação judicial de isenção](https://www.rochaesantosadvocacia.com.br/post/a%C3%A7%C3%A3o-de-isen%C3%A7%C3%A3o-de-imposto-de-renda).
 
 ## Quanto Pode Voltar ao Seu Bolso: Uma Simulação Hipotética
 
@@ -114,7 +114,7 @@ _Por Dr. Rafael Rocha, OAB/MG 193.958 — Juiz de Fora e todo o Brasil._
 
 Quem tenta sozinho corre riscos concretos: levar um laudo incompleto, aceitar uma data de início que deixa dinheiro de fora, esquecer de pedir os cinco anos anteriores ou desistir depois da primeira negativa. São erros comuns, e quase todos se evitam com uma boa análise antes do pedido.
 
-O escritório atua com [isenção de imposto de renda por doença grave](https://www.rochaesantosadvocacia.com.br/isencao-de-ir), com atendimento presencial em Juiz de Fora e online para todo o Brasil, e sem promessa de resultado, já que cada caso exige análise individual.
+O escritório atua com [isenção de IR por doença grave](https://www.rochaesantosadvocacia.com.br/isencao-de-ir), com atendimento presencial em Juiz de Fora e online para todo o Brasil, e sem promessa de resultado, já que cada caso exige análise individual.
 
 ## Perguntas Frequentes sobre a Isenção de Imposto de Renda no INSS
 

@@ -1,0 +1,35 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "206d6997-0b9f-45e5-b50a-ccd2ce365deb",
+  "titulo": "Parcelamento da PGFN em 2026: Parcelar ou Negociar com Desconto? Como Escolher o Caminho Certo Para a Sua Dívida",
+  "situacaoNoWix": "UNPUBLISHED",
+  "estatisticas": {
+    "palavras": 2010,
+    "variacaoRitmoFrases": 0.53,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "Em linguagem clara",
+      "Este artigo/guia foi escrito para",
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 50,
+    "h2": 11,
+    "perguntasFaq": 6,
+    "linksInternos": 5,
+    "ocorrenciasPalavraChave": 8,
+    "citacoesJuridicas": 5
+  },
+  "bloqueios": [],
+  "avisos": [],
+  "citacoesDetectadas": [
+    "Lei 10.522/2002",
+    "Lei 13.988/2020",
+    "Edital PGDAU nº 6/2026",
+    "Edital PGDAU nº 10/2026",
+    "Portaria PGFN 448/2019"
+  ],
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "agendado_para": "2026-12-09T12:00:00Z"
+}

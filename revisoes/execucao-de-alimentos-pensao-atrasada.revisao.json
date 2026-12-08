@@ -1,0 +1,26 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "b5a3efbf-c322-4b7b-93e3-458d79720807",
+  "titulo": "Execução de Alimentos Pensão Atrasada: Prisão Civil, Penhora ou Desconto em Folha? Como Receber o Que Está em Atraso (2026)",
+  "situacaoNoWix": "UNPUBLISHED (depois SCHEDULED para 2026-12-10T12:00:00Z)",
+  "rodadas": "1ª: REPROVADO (K2 palavra-chave no 1º parágrafo) e aviso K4; corrigido. 2ª: APROVADO_COM_AVISOS (H5, duas perguntas do FAQ repetidas); corrigido. 3ª: APROVADO 100.",
+  "estatisticas": {
+    "palavras": 2351,
+    "variacaoRitmoFrases": 0.52,
+    "viciosIA": 0,
+    "formulasDaCasa": ["Na prática"],
+    "palavrasRepetidasDeArtigosRecentes": 51,
+    "h2": 11,
+    "perguntasFaq": 7,
+    "linksInternos": 3,
+    "ocorrenciasPalavraChave": 5,
+    "citacoesJuridicas": 0
+  },
+  "bloqueios": [],
+  "avisos": [],
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "recentesComparados": 8,
+  "observacao": "Citações só de dispositivos legais (CPC arts. 528 a 533, 782, 833, 911; CC arts. 197 e 206; CF art. 5º, LXVII), conferidos no normas.leg.br. Julgados e Súmula 309/STJ NÃO citados: scon.stj.jus.br recusou o acesso da nuvem."
+}

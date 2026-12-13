@@ -7,6 +7,14 @@ BASE JURÍDICA: STJ, Tema Repetitivo 1.427 (REsp 2.223.487/RS, 2.244.357/PR e 2.
 GATILHO: A - novidade jurídica: Tema 1.427 julgado pela Primeira Seção do STJ em 09/12/2026; o blog só tem o post de 09/11 que tratava o tema como pendente.
 DATA DA SUGESTÃO: 2026-12-13
 ---
+FRENTE: Planejamento tributário e patrimonial
+TEMA: Aluguel na Reforma Tributária: Quem Vive de Renda de Imóveis Vai Pagar IBS e CBS a Partir de 2027? (2026)
+PALAVRA-CHAVE: aluguel na reforma tributária
+DECISÃO DO LEITOR: recebo aluguéis de vários imóveis como pessoa física: vou passar a pagar IBS e CBS, e vale a pena reorganizar o patrimônio (por exemplo, numa holding)?
+BASE JURÍDICA: LC 214/2025 - regime específico das operações com bens imóveis (locação, cessão onerosa e arrendamento com redução de 70% das alíquotas de IBS e CBS) e pessoa física contribuinte quando a receita com locação, cessão onerosa e arrendamento no ano anterior superar R$ 240.000,00 e envolver mais de três imóveis - localizar e conferir os artigos no texto oficial (normas.leg.br); EC 132/2023 e cronograma de transição (CBS a partir de 2027; IBS gradual) - confirmar. Ângulo: o que muda para o locador pessoa física e quando; holding como opção a avaliar caso a caso, sem prometer economia. Página de serviço: holding patrimonial ou planejamento tributário - confirmar a URL em https://www.rochaesantosadvocacia.com.br/practice-areas (no revisor, usar paginaServicoExtra). Linkar "Advogado para Reforma Tributária: Como Preparar sua Empresa para o CBS e o IBS".
+GATILHO: B - lacuna competitiva + prazo real: a CBS começa em 2027; o blog não trata da locação na reforma (levantamento do Rafael, 13/12/2026).
+DATA DA SUGESTÃO: 2026-12-13
+---
 FRENTE: II - Regularização de dívidas tributárias
 TEMA: Nome da Empresa no CADIN: O Que Isso Trava e Como Sair da Lista (2026)
 PALAVRA-CHAVE: dívida no CADIN
@@ -14,6 +22,14 @@ DECISÃO DO LEITOR: pago, parcelo ou contesto para sair do CADIN e voltar a ter 
 BASE JURÍDICA: Lei 10.522/2002, arts. 2º a 7º (inclusão, prazo e suspensão do registro com parcelamento ou garantia); CADIN estadual de Minas Gerais - confirmar na pesquisa.
 GATILHO: B - lacuna competitiva: cerca de 10 termos com 100–1 mil buscas/mês ("cadin parcelamento" e "parcelar cadin" com lance até R$ 30,38; "divida no cadin" R$ 12,74; "cadin divida ativa" R$ 11,47) (Google Ads, 11/11/2026); o blog não tem post sobre o CADIN.
 DATA DA SUGESTÃO: 2026-11-11
+---
+FRENTE: Planejamento tributário e patrimonial
+TEMA: ITBI na Holding: STF Decide Que Levar Imóveis Para o Capital Social da Empresa Não Paga ITBI, Mesmo em Atividade Imobiliária (2026)
+PALAVRA-CHAVE: itbi na integralização de imóveis
+DECISÃO DO LEITOR: quero colocar meus imóveis numa holding ou empresa: vou pagar ITBI nessa transferência?
+BASE JURÍDICA: STF, decisão de outubro de 2026 sobre a imunidade do ITBI na integralização de imóveis ao capital social, mesmo em empresas de atividade imobiliária, respeitado o limite do capital - localizar o tema de repercussão geral ou o processo no portal do STF (portal.stf.jus.br) e conferir a tese; Constituição, art. 156, § 2º, I; Tema 796/STF (limite: valor que exceder o capital integralizado) - confirmar. Leitor: família ou empresário que pensa em holding; explicar sem prometer economia e mostrar os cuidados (valor declarado, o que excede o capital, ITCD em doação de quotas em MG). Página de serviço: holding patrimonial - confirmar a URL em https://www.rochaesantosadvocacia.com.br/practice-areas (no revisor, usar paginaServicoExtra).
+GATILHO: A - novidade jurídica: decisão do STF de outubro de 2026 (levantamento do Rafael, 13/12/2026); o blog não trata do ITBI na holding.
+DATA DA SUGESTÃO: 2026-12-13
 ---
 FRENTE: II - Regularização de dívidas tributárias
 TEMA: ICMS em Dívida Ativa em Minas Gerais: Como Parcelar e Evitar o Protesto e a Cobrança na Justiça (2026)

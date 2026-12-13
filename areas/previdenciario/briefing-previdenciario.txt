@@ -3,8 +3,25 @@ TEMA: Emenda 143: O Que Muda no Pedido ao INSS, na Perícia e no BPC (e O Que Co
 PALAVRA-CHAVE: emenda 143 inss
 DECISÃO DO LEITOR: a nova emenda muda alguma coisa no meu pedido, no meu processo contra o INSS ou no meu BPC, e preciso fazer algo agora?
 CONDIÇÃO: o TEXTO FINAL da Emenda Constitucional 143/2026 precisa estar disponível em fonte oficial (Diário Oficial da União, Câmara - www2.camara.leg.br/legin, ou Senado - normas.leg.br/legis.senado.leg.br). Em 13/12/2026 só havia notícias da promulgação (11/12/2026) e notas sobre o texto proposto (PEC 26/2026).
-BASE JURÍDICA: Emenda Constitucional 143/2026 (origem: PEC 26/2026, promulgada em 11/12/2026). Pontos a conferir NO TEXTO FINAL, porque as fontes do levantamento são secundárias: pagamento do benefício a partir do requerimento administrativo; perícia judicial seguindo os critérios do INSS; documento novo apresentado só em juízo suspendendo o processo por até 60 dias; mudanças no BPC (nota da OAB-SP cita o art. 195, § 20, da Constituição); programa permanente de revisão de benefícios (art. 164-C); eventual questionamento no STF. Não citar nada que não esteja no texto publicado. Leitor: segurado, requerente de BPC e quem já tem ação contra o INSS. Linkar os posts "BPC LOAS Negado Depois da Perícia" e "Revisão de Benefício do INSS" e a página /advogado-bpc-loas.
+BASE JURÍDICA: Emenda Constitucional 143/2026 (origem: PEC 26/2026, promulgada em 11/12/2026). Pontos a conferir NO TEXTO FINAL, porque as fontes do levantamento são secundárias: pagamento do benefício a partir do requerimento administrativo; perícia judicial seguindo os critérios do INSS; documento novo apresentado só em juízo suspendendo o processo por até 60 dias; mudanças no BPC (nota da OAB-SP cita o art. 195, § 20, da Constituição); programa permanente de revisão de benefícios (art. 164-C); eventual questionamento no STF. Não citar nada que não esteja no texto publicado. Leitor: segurado, requerente de BPC e quem já tem ação contra o INSS. Linkar os posts "BPC LOAS Negado Depois da Perícia" e "Revisão de Benefício do INSS" e a página /advogado-bpc-loas. Atenção: em 12/12/2026 o Conselho Federal da OAB propôs ação no STF contra os trechos da emenda sobre precatórios e sobre ações de concessão e revisão de benefícios do INSS, com pedido de liminar - antes de escrever, verificar no portal do STF se houve liminar suspendendo algum trecho e dizer isso no texto.
 GATILHO: A - novidade jurídica: EC 143/2026 promulgada em 11/12/2026 (fichas 1 e correlatas do levantamento de legislação do espaço STJ e STF de 13/12/2026); o blog não tem post sobre a emenda.
+DATA DA SUGESTÃO: 2026-12-13
+---
+FRENTE: V - Auxílio-acidente (INSS)
+TEMA: Aposentadoria por Invalidez Depois da Reforma: Por Que o Valor Ficou em 60% e Quando Ele Pode Chegar a 100% (2026)
+PALAVRA-CHAVE: cálculo da aposentadoria por invalidez
+DECISÃO DO LEITOR: o valor da minha aposentadoria por incapacidade está certo, ou a minha doença pode ter origem no trabalho e mudar o cálculo para 100%?
+BASE JURÍDICA: STF, Tema 1.300 de repercussão geral (RE 1.469.150) - constitucionalidade do cálculo da aposentadoria por incapacidade permanente da EC 103/2019 (60% da média + 2% por ano acima de 20 anos de contribuição; 100% só em acidente de trabalho, doença profissional ou do trabalho), mesmo em doenças graves - conferir data do julgamento, tese e efeitos no portal do STF (portal.stf.jus.br); EC 103/2019, art. 26, §§ 2º e 3º; Lei 8.213/1991, arts. 19 a 21 (acidente do trabalho e doenças equiparadas) - ler no normas.leg.br. Ângulo para o leitor: muita gente com doença grave acha que tem direito a 100%; o caminho legítimo é verificar se a incapacidade tem origem no trabalho. Sem prometer revisão. Linkar o post de isenção de IR para aposentados por doença grave e a página /advogado-auxilio-acidente.
+GATILHO: A - novidade jurídica: Tema 1.300/STF confirmou o cálculo (levantamento de notícias do Rafael, 13/12/2026); o blog não tem post sobre o cálculo da aposentadoria por incapacidade.
+DATA DA SUGESTÃO: 2026-12-13
+---
+FRENTE: IV - BPC/LOAS
+TEMA: Prazo de 10 Anos Para Revisar a Aposentadoria: O Que o STJ Decidiu e Por Que o Pedido no INSS Não Segura o Prazo (2026)
+PALAVRA-CHAVE: prazo para revisão de aposentadoria
+DECISÃO DO LEITOR: ainda dá tempo de revisar a minha aposentadoria ou pensão, e o pedido que fiz no INSS protegeu o meu prazo?
+CONDIÇÃO: só escrever quando a TESE OFICIAL do Tema 1.370/STJ estiver publicada (notícia oficial em www.stj.jus.br ou acórdão). Em 13/12/2026 a página de repetitivos do STJ mostrava "Mérito julgado" em 03/12/2026 e a tese "aguardando a publicação do acórdão".
+BASE JURÍDICA: STJ, Tema Repetitivo 1.370 (REsp 2.205.049/RS, 2.178.138/SC e 2.225.369/RS, Primeira Seção, rel. Min. Gurgel de Faria, julgado em 03/12/2026) - https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1370&cod_tema_final=1370 ; Lei 8.213/1991, art. 103 (redações das Leis 10.839/2004 e 13.846/2019). Segundo a imprensa (miottoesilva.com.br, 11/12/2026), o STJ fixou prazo único de 10 anos contado do primeiro dia do mês seguinte ao primeiro pagamento, e o pedido administrativo de revisão não interrompe nem suspende o prazo - conferir tudo na tese oficial. Leitor: aposentado e pensionista do INSS. Linkar o post "Revisão de Benefício do INSS" (07/2026).
+GATILHO: A - novidade jurídica: Tema 1.370/STJ julgado em 03/12/2026; o blog não trata do prazo de decadência.
 DATA DA SUGESTÃO: 2026-12-13
 ---
 FRENTE: IV - BPC/LOAS
@@ -12,7 +29,24 @@ TEMA: Emenda 143 e Precatórios: O Que Muda Para Quem Tem Dinheiro a Receber do 
 PALAVRA-CHAVE: emenda 143 precatórios
 DECISÃO DO LEITOR: tenho valores a receber numa ação contra o INSS ou a União; a emenda muda quando ou como eu recebo?
 CONDIÇÃO: só escrever se o TEXTO FINAL da EC 143/2026, em fonte oficial, confirmar mudanças no pagamento de precatórios ou RPVs da União. As fontes do levantamento divergem: uma registra novas etapas antes do pagamento (incidente de conformidade) e outra registra que o trecho que submetia decisões já transitadas em julgado a uma câmara de conciliação foi retirado (418 votos a 14). Se o texto final não trouxer mudança relevante, não escreva: adie e avise o Rafael no relatório.
-BASE JURÍDICA: Emenda Constitucional 143/2026 (PEC 26/2026) - conferir no texto oficial os dispositivos sobre precatórios; Constituição, art. 100; regras de RPV (Lei 10.259/2001, art. 17) - confirmar. Explicar a diferença entre RPV e precatório em linguagem leiga. Público: quem tem ação contra o INSS ou contra a União, inclusive restituição de IR por doença grave. Linkar o post "Advogado para Restituição de Imposto de Renda por Doença Grave" se estiver publicado.
+BASE JURÍDICA: Emenda Constitucional 143/2026 (PEC 26/2026) - conferir no texto oficial os dispositivos sobre precatórios; Constituição, art. 100; regras de RPV (Lei 10.259/2001, art. 17) - confirmar. Explicar a diferença entre RPV e precatório em linguagem leiga. Público: quem tem ação contra o INSS ou contra a União, inclusive restituição de IR por doença grave. Linkar o post "Advogado para Restituição de Imposto de Renda por Doença Grave" se estiver publicado. Atenção: em 12/12/2026 o Conselho Federal da OAB propôs ação no STF contra os trechos da emenda sobre precatórios e sobre ações de concessão e revisão de benefícios do INSS, com pedido de liminar - antes de escrever, verificar no portal do STF se houve liminar suspendendo algum trecho e dizer isso no texto.
 GATILHO: A - novidade jurídica: EC 143/2026 promulgada em 11/12/2026 (fichas 11 e 13 do levantamento de legislação do espaço STJ e STF de 13/12/2026, unidas num artigo só).
+DATA DA SUGESTÃO: 2026-12-13
+---
+FRENTE: IV - BPC/LOAS
+TEMA: Aposentadoria da Pessoa com Deficiência: Como É Calculada Hoje e O Que o STF Vai Decidir (Tema 1.497) (2026)
+PALAVRA-CHAVE: aposentadoria da pessoa com deficiência
+DECISÃO DO LEITOR: tenho deficiência e vou me aposentar (ou já me aposentei depois de 2019): o que muda para mim e o que devo guardar?
+BASE JURÍDICA: LC 142/2013 (aposentadoria da pessoa com deficiência); EC 103/2019, art. 22 e art. 26; STF, Tema 1.497 de repercussão geral (RE 1.597.638) - média com 100% das contribuições ou descarte das 20% menores; repercussão geral reconhecida por unanimidade, sem data de julgamento - conferir no portal do STF. Explicar as regras de hoje (tempo e idade por grau de deficiência, avaliação biopsicossocial) e o que está em discussão, SEM prometer revisão. Não confundir com BPC. Linkar "BPC/LOAS para Pessoa com Deficiência: Guia Completo 2026" e a página /advogado-bpc-loas.
+GATILHO: B - lacuna competitiva + A: o blog não tem post sobre aposentadoria da pessoa com deficiência; o STF reconheceu repercussão geral no Tema 1.497 (levantamento de 13/12/2026).
+DATA DA SUGESTÃO: 2026-12-13
+---
+FRENTE: V - Auxílio-acidente (INSS)
+TEMA: Aposentadoria Especial Sem Idade Mínima? O Que o STF Decidiu na ADI 6.309 e Quem Pode Se Beneficiar (2026)
+PALAVRA-CHAVE: aposentadoria especial idade mínima
+DECISÃO DO LEITOR: trabalhei exposto a agentes nocivos e tive o pedido negado por idade: a decisão do STF me ajuda e o que faço agora?
+CONDIÇÃO: só escrever depois que o STF julgar os EMBARGOS DE DECLARAÇÃO na ADI 6.309 (sessão virtual noticiada a partir de 18/12/2026; as fontes divergem sobre a data). Conferir o resultado e eventual modulação de efeitos no portal do STF (portal.stf.jus.br). Se ainda pendentes, adie e avise.
+BASE JURÍDICA: STF, ADI 6.309 - inconstitucionalidade da idade mínima de 55, 58 e 60 anos da EC 103/2019 para a aposentadoria especial (julgada em 03/06/2026, 6 a 5; acórdão publicado em 02/10/2026) - conferir; EC 103/2019, art. 19, § 1º, I, e art. 21; Lei 8.213/1991, arts. 57 e 58. Explicar a quem a decisão se aplica depois dos embargos, sem prometer concessão. Linkar o guia "Aposentadoria Especial" (2023, que precisa ser atualizado depois) e "Aposentadoria INSS: Guia Completo".
+GATILHO: A - novidade jurídica: ADI 6.309 com embargos pautados (levantamento de 13/12/2026); o único post do blog sobre aposentadoria especial é de 2023.
 DATA DA SUGESTÃO: 2026-12-13
 ---

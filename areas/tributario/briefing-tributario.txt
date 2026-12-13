@@ -1,3 +1,12 @@
+FRENTE: VII - Equiparação hospitalar para clínicas odontológicas
+TEMA: Equiparação Hospitalar para Clínica Odontológica: O Que o STJ Decidiu e O Que a Clínica Precisa Ter Para Pagar Menos IRPJ e CSLL (2026)
+PALAVRA-CHAVE: equiparação hospitalar clínica odontológica
+DECISÃO DO LEITOR: a minha clínica pode reduzir o IRPJ e a CSLL daqui para frente e recuperar o que pagou a mais nos últimos 5 anos?
+CONDIÇÃO: só escrever quando a TESE OFICIAL do Tema 1.427/STJ estiver publicada (notícia oficial em www.stj.jus.br ou acórdão do REsp 2.223.487/RS). Em 13/12/2026 a página de repetitivos do STJ mostrava "Mérito julgado" em 09/12/2026 e a tese "aguardando a publicação do acórdão". Não escrever com base só em notícia de imprensa (ConJur de 11/12/2026 relatou que cirurgias odontológicas contam como serviço hospitalar, com requisitos de sociedade empresária, estrutura e equipe especializada): usar a imprensa apenas como pista do que procurar.
+BASE JURÍDICA: STJ, Tema Repetitivo 1.427 (REsp 2.223.487/RS, 2.244.357/PR e 2.202.212/RS, Primeira Seção, rel. Min. Teodoro Silva Santos, julgado em 09/12/2026) - conferir tese, requisitos e eventual modulação em https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1427&cod_tema_final=1427 ; Lei 9.249/1995, art. 15, § 1º, III, "a", e art. 20 (redação da Lei 11.727/2008); Tema 217/STJ (REsp 1.116.399/BA); requisitos da Anvisa (RDC 50/2002) e da Receita (IN RFB 1.700/2017, art. 33, alterado pela IN 2.343/2026) - confirmar. Leitor: dono de clínica odontológica, não contador nem advogado (guia, seção 17). Linkar o post de 09/11/2026 "Equiparação Hospitalar Dentista Procedimentos" e a página de serviço /equiparacao-hospitalar-clinicas-odontologicas. No relatório, lembrar o Rafael de que o post de 09/11 ("O Que o STJ Ainda Vai Decidir") precisa ser atualizado com o resultado.
+GATILHO: A - novidade jurídica: Tema 1.427 julgado pela Primeira Seção do STJ em 09/12/2026; o blog só tem o post de 09/11 que tratava o tema como pendente.
+DATA DA SUGESTÃO: 2026-12-13
+---
 FRENTE: II - Regularização de dívidas tributárias
 TEMA: Nome da Empresa no CADIN: O Que Isso Trava e Como Sair da Lista (2026)
 PALAVRA-CHAVE: dívida no CADIN

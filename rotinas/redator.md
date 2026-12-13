@@ -103,7 +103,13 @@ FRENTE, TEMA, PALAVRA-CHAVE, DECISÃO DO LEITOR, BASE JURÍDICA, GATILHO e DATA 
 **DECISÃO DO LEITOR** é o que o leitor quer decidir ao terminar o artigo (ex.: "vale a pena entrar
 na Justiça para recuperar os 5 anos?"). O texto inteiro é escrito para ajudá-lo nessa decisão.
 
-- **Há bloco:** use o **primeiro** (o mais antigo). TEMA é a base do título; PALAVRA-CHAVE é a frase
+- **Campo CONDIÇÃO (opcional):** algumas pautas só podem ser escritas depois de um fato (ex.: "tese
+  oficial publicada pelo STJ", "texto final da emenda publicado no Diário Oficial"). Antes de escrever,
+  confira a condição em fonte oficial. Se ela **não** estiver cumprida, não escreva essa pauta: deixe o
+  bloco onde está, passe para o próximo bloco da fila e abra o relatório com
+  "⏸️ PAUTA ADIADA: <tema> — <condição que faltou e onde você conferiu>". Se nenhuma pauta da fila puder
+  ser escrita, relate isso e siga para P10.
+- **Há bloco:** use o **primeiro** (o mais antigo) cuja CONDIÇÃO, se houver, esteja cumprida. TEMA é a base do título; PALAVRA-CHAVE é a frase
   exata de SEO; BASE JURÍDICA é o ponto de partida da pesquisa (confirme tudo na web, nunca cite só o
   que veio no bloco); GATILHO (A = novidade jurídica, B = lacuna competitiva) só vai para o relatório.
 - **Arquivo vazio ou inexistente:** não crie artigo. Pule para P10 (calibração), depois P11 e P12, e
@@ -343,6 +349,9 @@ Se o push falhar por rede, tente de novo até 4 vezes (esperando 2, 4, 8 e 16 se
 
 - **Primeira linha (Fase 2):** "📅 AGENDADO para <dia da semana, DD/MM, 9h> — para vetar, cancele em
   Blog → Agendados no Wix" **ou** "⚠️ FICOU COMO RASCUNHO, NÃO AGENDADO: <motivo>".
+  Se alguma pauta foi adiada (CONDIÇÃO não cumprida), acrescente logo abaixo "⏸️ PAUTA ADIADA: ...".
+  **Qualquer ponto que não deu para confirmar em fonte oficial vai para o topo do relatório**, com o
+  que exatamente ficou sem confirmação e o que o Rafael precisa conferir.
 - **Artigo:** pauta (FRENTE e gatilho A ou B), título, palavra-chave, id do rascunho e ficha de
   variação escolhida.
 - **Capa:** se foi enviada ao Wix e definida como imagem de capa (com o `file.id`). Se não foi, o

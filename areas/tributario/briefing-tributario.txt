@@ -7,14 +7,6 @@ BASE JURÍDICA: STJ, Tema Repetitivo 1.427 (REsp 2.223.487/RS, 2.244.357/PR e 2.
 GATILHO: A - novidade jurídica: Tema 1.427 julgado pela Primeira Seção do STJ em 09/12/2026; o blog só tem o post de 09/11 que tratava o tema como pendente.
 DATA DA SUGESTÃO: 2026-12-13
 ---
-FRENTE: Planejamento tributário e patrimonial
-TEMA: Aluguel na Reforma Tributária: Quem Vive de Renda de Imóveis Vai Pagar IBS e CBS a Partir de 2027? (2026)
-PALAVRA-CHAVE: aluguel na reforma tributária
-DECISÃO DO LEITOR: recebo aluguéis de vários imóveis como pessoa física: vou passar a pagar IBS e CBS, e vale a pena reorganizar o patrimônio (por exemplo, numa holding)?
-BASE JURÍDICA: LC 214/2025 - regime específico das operações com bens imóveis (locação, cessão onerosa e arrendamento com redução de 70% das alíquotas de IBS e CBS) e pessoa física contribuinte quando a receita com locação, cessão onerosa e arrendamento no ano anterior superar R$ 240.000,00 e envolver mais de três imóveis - localizar e conferir os artigos no texto oficial (normas.leg.br); EC 132/2023 e cronograma de transição (CBS a partir de 2027; IBS gradual) - confirmar. Ângulo: o que muda para o locador pessoa física e quando; holding como opção a avaliar caso a caso, sem prometer economia. Página de serviço: holding patrimonial ou planejamento tributário - confirmar a URL em https://www.rochaesantosadvocacia.com.br/practice-areas (no revisor, usar paginaServicoExtra). Linkar "Advogado para Reforma Tributária: Como Preparar sua Empresa para o CBS e o IBS".
-GATILHO: B - lacuna competitiva + prazo real: a CBS começa em 2027; o blog não trata da locação na reforma (levantamento do Rafael, 13/12/2026).
-DATA DA SUGESTÃO: 2026-12-13
----
 FRENTE: II - Regularização de dívidas tributárias
 TEMA: Nome da Empresa no CADIN: O Que Isso Trava e Como Sair da Lista (2026)
 PALAVRA-CHAVE: dívida no CADIN

@@ -1,0 +1,37 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "80fcfebf-6f61-4622-aa02-b0792d15340a",
+  "titulo": "Isenção de Imposto de Renda Até 5 Mil: Quem Tem Doença Grave Ainda Precisa Pedir a Sua? (2026)",
+  "situacaoNoWix": "UNPUBLISHED",
+  "estatisticas": {
+    "palavras": 2095,
+    "variacaoRitmoFrases": 0.52,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "A boa notícia é que",
+      "Em linguagem clara",
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 18,
+    "h2": 10,
+    "perguntasFaq": 7,
+    "linksInternos": 5,
+    "ocorrenciasPalavraChave": 5,
+    "citacoesJuridicas": 6
+  },
+  "bloqueios": [],
+  "avisos": [],
+  "citacoesDetectadas": [
+    "Lei 15.270/2025",
+    "Lei 9.250/1995",
+    "Lei 7.713/1988",
+    "Súmula 598 do STJ",
+    "Súmula 627",
+    "Tema 250"
+  ],
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "palavraChave": "isenção de imposto de renda até 5 mil",
+  "agendadoPara": "2026-12-21T12:00:00Z"
+}

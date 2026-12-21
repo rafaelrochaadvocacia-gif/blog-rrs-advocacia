@@ -1,0 +1,30 @@
+[
+  {
+    "citacao": "Lei 9.249/1995",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm"
+  },
+  {
+    "citacao": "Lei 7.689/1988",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7689.htm"
+  },
+  {
+    "citacao": "Lei 5.172/1966 (art. 165, I)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+  },
+  {
+    "citacao": "Tema 1.427 (Tema Repetitivo 1.427/STJ, acórdão publicado em 18/12/2026)",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1427&cod_tema_final=1427"
+  },
+  {
+    "citacao": "REsp 2.223.487/RS",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1427&cod_tema_final=1427"
+  },
+  {
+    "citacao": "Tema 217 (Tema Repetitivo 217/STJ)",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=217&cod_tema_final=217"
+  },
+  {
+    "citacao": "REsp 1.116.399/BA",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=217&cod_tema_final=217"
+  }
+]

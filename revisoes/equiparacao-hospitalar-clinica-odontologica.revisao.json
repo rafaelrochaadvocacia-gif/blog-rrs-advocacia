@@ -1,0 +1,24 @@
+{
+  "postId": "012333f8-a1a8-4831-9746-c6005aee8a63",
+  "status": "APROVADO",
+  "nota": 100,
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "bloqueios": [],
+  "avisos": [],
+  "estatisticas": {
+    "palavras": 2145,
+    "variacaoRitmoFrases": 0.59,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 41,
+    "h2": 11,
+    "perguntasFaq": 7,
+    "linksInternos": 3,
+    "ocorrenciasPalavraChave": 4,
+    "citacoesJuridicas": 7
+  },
+  "agendadoPara": "2026-12-23T12:00:00Z"
+}

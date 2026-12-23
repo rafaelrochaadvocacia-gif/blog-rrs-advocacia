@@ -1,0 +1,34 @@
+{
+  "status": "APROVADO_COM_AVISOS",
+  "nota": 98,
+  "postId": "b16630d7-3440-4fe5-a10e-dff633e0a7fb",
+  "titulo": "Emenda 143 INSS: O Que Muda no Pedido, na Perícia e no BPC, e O Que Continua Igual (2026)",
+  "situacaoNoWix": "UNPUBLISHED",
+  "estatisticas": {
+    "palavras": 2642,
+    "variacaoRitmoFrases": 0.56,
+    "viciosIA": 1,
+    "formulasDaCasa": [
+      "Em linguagem clara",
+      "Este artigo/guia foi escrito para",
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 27,
+    "h2": 13,
+    "perguntasFaq": 7,
+    "linksInternos": 4,
+    "ocorrenciasPalavraChave": 6,
+    "citacoesJuridicas": 0
+  },
+  "bloqueios": [],
+  "avisos": [
+    "E8 Seção de simulação/exemplo numérico (corrigido depois da rodada: H2 renomeado para 'Simulação Hipotética: ...'; nova rodada completa não executada, correção conferida só pelo padrão do revisor)"
+  ],
+  "citacoesDetectadas": [],
+  "verificacoes": 58,
+  "aprovadas": 57,
+  "rodadas": 1,
+  "pendencias_fonte_oficial": [
+    "Ação da OAB no STF (12/12/2026) e ausência de liminar: confirmado só em notícias; portal.stf.jus.br retornou 403 para a nuvem"
+  ]
+}

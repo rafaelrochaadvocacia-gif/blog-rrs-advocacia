@@ -1,12 +1,3 @@
-FRENTE: IV - BPC/LOAS
-TEMA: Emenda 143: O Que Muda no Pedido ao INSS, na Perícia e no BPC (e O Que Continua Igual) (2026)
-PALAVRA-CHAVE: emenda 143 inss
-DECISÃO DO LEITOR: a nova emenda muda alguma coisa no meu pedido, no meu processo contra o INSS ou no meu BPC, e preciso fazer algo agora?
-CONDIÇÃO: o TEXTO FINAL da Emenda Constitucional 143/2026 precisa estar disponível em fonte oficial (Diário Oficial da União, Câmara - www2.camara.leg.br/legin, ou Senado - normas.leg.br/legis.senado.leg.br). Em 13/12/2026 só havia notícias da promulgação (11/12/2026) e notas sobre o texto proposto (PEC 26/2026).
-BASE JURÍDICA: Emenda Constitucional 143/2026 (origem: PEC 26/2026, promulgada em 11/12/2026). Pontos a conferir NO TEXTO FINAL, porque as fontes do levantamento são secundárias: pagamento do benefício a partir do requerimento administrativo; perícia judicial seguindo os critérios do INSS; documento novo apresentado só em juízo suspendendo o processo por até 60 dias; mudanças no BPC (nota da OAB-SP cita o art. 195, § 20, da Constituição); programa permanente de revisão de benefícios (art. 164-C); eventual questionamento no STF. Não citar nada que não esteja no texto publicado. Leitor: segurado, requerente de BPC e quem já tem ação contra o INSS. Linkar os posts "BPC LOAS Negado Depois da Perícia" e "Revisão de Benefício do INSS" e a página /advogado-bpc-loas. Atenção: em 12/12/2026 o Conselho Federal da OAB propôs ação no STF contra os trechos da emenda sobre precatórios e sobre ações de concessão e revisão de benefícios do INSS, com pedido de liminar - antes de escrever, verificar no portal do STF se houve liminar suspendendo algum trecho e dizer isso no texto.
-GATILHO: A - novidade jurídica: EC 143/2026 promulgada em 11/12/2026 (fichas 1 e correlatas do levantamento de legislação do espaço STJ e STF de 13/12/2026); o blog não tem post sobre a emenda.
-DATA DA SUGESTÃO: 2026-12-13
----
 FRENTE: V - Auxílio-acidente (INSS)
 TEMA: Aposentadoria por Invalidez Depois da Reforma: Por Que o Valor Ficou em 60% e Quando Ele Pode Chegar a 100% (2026)
 PALAVRA-CHAVE: cálculo da aposentadoria por invalidez

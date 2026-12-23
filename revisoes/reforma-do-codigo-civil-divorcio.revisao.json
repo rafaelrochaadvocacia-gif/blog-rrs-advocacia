@@ -1,0 +1,32 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "f3461c14-448c-4d70-aa79-58ff2f459c36",
+  "titulo": "Reforma do Código Civil Divórcio: O Que o Senado Propõe Mudar e O Que Ainda Não Vale em 2026",
+  "situacaoNoWix": "UNPUBLISHED",
+  "estatisticas": {
+    "palavras": 2202,
+    "variacaoRitmoFrases": 0.57,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "A boa notícia é que",
+      "Em linguagem clara",
+      "Este artigo/guia foi escrito para"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 35,
+    "h2": 10,
+    "perguntasFaq": 6,
+    "linksInternos": 3,
+    "ocorrenciasPalavraChave": 4,
+    "citacoesJuridicas": 1
+  },
+  "bloqueios": [],
+  "avisos": [],
+  "citacoesDetectadas": [
+    "Lei 4/2025"
+  ],
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "rodadas": 2,
+  "observacao": "1ª rodada: APROVADO_COM_AVISOS (E8, H4, H7), corrigidos; 2ª rodada: APROVADO 59/59."
+}

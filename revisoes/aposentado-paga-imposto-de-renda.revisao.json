@@ -1,0 +1,16 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "8e7ca7fa-0a06-4bad-a053-fb217cd5093e",
+  "titulo": "Aposentado Paga Imposto de Renda? O Que Vale em 2026 por Idade, Valor da Aposentadoria e Doença Grave",
+  "situacaoNoWix": "UNPUBLISHED",
+  "rodadas": 2,
+  "primeiraRodada": {"status": "APROVADO_COM_AVISOS", "nota": 97, "avisos": ["H5 subtítulos repetidos (Por Que Contar com..., Quanto tempo demora?)", "H7 213 palavras iguais a artigos recentes"]},
+  "estatisticas": {"palavras": 2166, "variacaoRitmoFrases": 0.5, "viciosIA": 0, "formulasDaCasa": ["Em linguagem clara", "Na prática"], "palavrasRepetidasDeArtigosRecentes": 44, "h2": 10, "perguntasFaq": 7, "linksInternos": 4, "ocorrenciasPalavraChave": 4, "citacoesJuridicas": 6},
+  "bloqueios": [],
+  "avisos": [],
+  "citacoesDetectadas": ["Lei 15.270/2025", "Lei 7.713/1988", "Lei 9.250/1995", "Súmula 598", "Súmula 627 do STJ", "Tema 250"],
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "agendamento": {"scheduledPublishDate": "2026-12-28T12:00:00Z"}
+}

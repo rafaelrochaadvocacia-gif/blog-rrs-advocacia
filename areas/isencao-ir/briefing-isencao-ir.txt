@@ -1,0 +1,37 @@
+FRENTE: I - Isenção de Imposto de Renda por doença grave
+TEMA: Sequela de AVC Dá Isenção de Imposto de Renda? Quando a Paralisia Dá Direito e Como Comprovar (2026)
+PALAVRA-CHAVE: avc isenção de imposto de renda
+DECISÃO DO LEITOR: tive (ou meu familiar teve) um AVC e ficou com sequela: a aposentadoria pode deixar de pagar imposto e dá para recuperar os últimos 5 anos?
+VIABILIDADE: DIVIDIDA. O AVC não está no rol do art. 6º, XIV, da Lei 7.713/1988 (lista taxativa, Tema 250/STJ); o direito vem da SEQUELA quando ela se enquadra em doença da lista, sobretudo "paralisia irreversível e incapacitante" (hemiplegia ou hemiparesia grave e permanente), e às vezes alienação mental (demência vascular) ou cegueira. Jurisprudência dividida: há decisão do TRF2 concedendo com laudo neurológico de sequela irreversível e decisões do TRF3 e do TRF4 negando quando a hemiparesia veio sem prova de irreversibilidade e incapacidade (levantamento de 26/12/2026; localizar e conferir os acórdãos nos sites dos tribunais antes de citar). Prova que decide: laudo neurológico com irreversibilidade, grau de incapacidade e dependência de terceiros (Súmula 598/STJ permite laudo particular em juízo; Súmula 627/STJ). Não citar a tese, atribuída ao STJ por um escritório concorrente, de que não é preciso haver paralisia: não foi encontrada. Tema 1037/STJ: só proventos de aposentadoria, reforma e pensão.
+BASE JURÍDICA: Lei 7.713/1988, art. 6º, XIV e XXI; Lei 9.250/1995, art. 30; Tema 250/STJ (REsp 1.116.620/BA); Súmulas 598 e 627/STJ; Tema 1037/STJ - conferir tudo. Tom honesto: deixar claro que não basta ter tido AVC. Linkar "Doenças que Dão Direito à Isenção: Lista Completa 2026", "Ação de Isenção de Imposto de Renda por Doença Grave" e a página /isencao-de-ir.
+GATILHO: B - lacuna competitiva: escritórios concorrentes (Barbieri, Garrastazu) ranqueiam com "AVC e isenção de IR"; o blog não tem post; AVC é comum entre aposentados.
+DATA DA SUGESTÃO: 2026-12-26
+---
+FRENTE: I - Isenção de Imposto de Renda por doença grave
+TEMA: Pensão de Filho com Deficiência Intelectual ou Autismo Paga Imposto de Renda? O Que Diz a Lei 8.687/93 e Como Recuperar os Últimos 5 Anos (2026)
+PALAVRA-CHAVE: isenção de imposto de renda deficiência intelectual
+DECISÃO DO LEITOR: meu filho (ou familiar) com deficiência intelectual ou autismo recebe pensão do INSS ou de previdência privada: o imposto descontado é devido e dá para recuperar?
+VIABILIDADE: FAVORÁVEL, COM LIMITE. Pela Lei 7.713/1988 não há isenção para autismo ou deficiência (fora do rol, Tema 250/STJ). Mas a Lei 8.687/1993, art. 1º (texto oficial conferido no normas.leg.br em 26/12/2026), exclui dos rendimentos tributáveis a pensão, o pecúlio, o montepio e o auxílio do regime de previdência social ou de previdência privada recebidos por "deficientes mentais" - definidos no parágrafo único como quem tem funcionamento intelectual subnormal com origem no período de desenvolvimento, associado à deterioração do comportamento adaptativo. Art. 2º: não vale para outras rendas. O autismo só se enquadra quando há deficiência intelectual comprovada em laudo; não foi encontrada decisão específica sobre autismo (cautela no texto). A Receita exige laudo com diagnóstico específico (Solução de Consulta citada em fonte secundária - confirmar). Confirmar também que a lei segue vigente e o artigo correspondente no regulamento do IR (Decreto 9.580/2018). Caso típico: filho maior com deficiência intelectual que recebe pensão por morte. Alienação mental (Lei 7.713, art. 6º, XIV) segue valendo para aposentados e pensionistas.
+BASE JURÍDICA: Lei 8.687/1993, arts. 1º e 2º; Lei 7.713/1988, art. 6º, XIV e XXI; Decreto 9.580/2018 (RIR) - confirmar; CTN, arts. 165 e 168 (restituição de 5 anos). Leitor: pais e responsáveis. Linkar "BPC/LOAS para Autismo" e "Isenção de Imposto de Renda por Alienação Mental" e a página /isencao-de-ir.
+GATILHO: B - lacuna competitiva: "autismo isenção imposto de renda" e "isenção imposto de renda pcd" têm 100–1 mil buscas/mês com concorrência baixa (Google Ads, 11/11/2026); a Lei 8.687/1993 é pouco explorada pelos concorrentes.
+DATA DA SUGESTÃO: 2026-12-26
+---
+FRENTE: I - Isenção de Imposto de Renda por doença grave
+TEMA: Pensionista com Doença Grave Tem Isenção de Imposto de Renda? Como Pedir e Recuperar os Últimos 5 Anos (2026)
+PALAVRA-CHAVE: pensionista com doença grave isenção de imposto de renda
+DECISÃO DO LEITOR: recebo pensão por morte e tenho uma doença grave: a pensão pode deixar de pagar imposto e dá para recuperar o que foi descontado?
+VIABILIDADE: FAVORÁVEL. Previsão expressa na Lei 7.713/1988, art. 6º, XXI (pensão recebida por portador de doença do inciso XIV), aplicada pela jurisprudência; vale também quando a doença surgiu depois da pensão; Súmulas 598 e 627/STJ. Atenção ao ponto mais comum de erro: a isenção depende da doença do PENSIONISTA, não de quem morreu. Restituição de 5 anos.
+BASE JURÍDICA: Lei 7.713/1988, art. 6º, XIV e XXI; Lei 9.250/1995, art. 30; Súmulas 598 e 627/STJ; Tema 250/STJ - conferir. Linkar "Isenção de IR para Pensionista Militar com Doença Grave", "Advogado para Restituição de Imposto de Renda por Doença Grave" e a página /isencao-de-ir.
+GATILHO: B - lacuna competitiva: o blog só tem o post da pensionista militar; o público do INSS é maior.
+DATA DA SUGESTÃO: 2026-12-26
+---
+FRENTE: I - Isenção de Imposto de Renda por doença grave
+TEMA: Isento de IR por Doença Grave Precisa Declarar? Como Informar os Rendimentos Isentos na Declaração de 2027
+PALAVRA-CHAVE: isento por doença grave precisa declarar imposto de renda
+DECISÃO DO LEITOR: já tenho (ou acabei de conseguir) a isenção por doença grave: preciso declarar o imposto de renda e como lanço os rendimentos sem cair na malha fina?
+CONDIÇÃO: só escrever quando a Receita Federal publicar as regras do IRPF 2027 (instrução normativa com prazos e critérios de obrigatoriedade, normalmente em fevereiro ou março).
+VIABILIDADE: PRÁTICA, SEM CONTROVÉRSIA. Ponto central (orientação do Rafael, 26/12/2026): a isenção NÃO dispensa a declaração; ela muda a forma de declarar. Os proventos passam a vir como isentos no informe de rendimentos da fonte pagadora, e a declaração segue o informe: ficha de rendimentos isentos e não tributáveis, linha de proventos de aposentadoria, reforma ou pensão por moléstia grave (conferir nome e número atuais da linha no programa de 2027), incluindo o 13º. A obrigatoriedade segue os critérios gerais do ano (ex.: rendimentos isentos acima do limite, bens acima do limite, venda de imóvel com lucro), então explicar em linguagem simples quando o isento está obrigado e por que costuma valer a pena declarar mesmo assim quando houve imposto retido. Tratar o caso de quem teve retenção em parte do ano e o informe que ainda não mostra a isenção.
+BASE JURÍDICA: instrução normativa da Receita sobre o IRPF 2027 (conferir número e limites quando publicada); Lei 7.713/1988, art. 6º, XIV e XXI; perguntas e respostas IRPF 2027 da Receita (quando publicado). Linkar "Isenção de Imposto de Renda INSS: Como Pedir", "Lei 7.713/88" e a página /isencao-de-ir.
+GATILHO: B - lacuna competitiva + época da declaração: dúvida recorrente dos clientes isentos; buscas como "idoso declara imposto de renda" e "aposentado declara irpf" aparecem no Google Ads (11/11/2026).
+DATA DA SUGESTÃO: 2026-12-26
+---

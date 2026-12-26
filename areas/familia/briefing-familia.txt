@@ -14,3 +14,39 @@ BASE JURÍDICA: STJ, 3ª Turma, rel. Min. Humberto Martins (dezembro de 2026) - 
 GATILHO: A - novidade jurídica: decisão da 3ª Turma do STJ (levantamento de 13/12/2026); o blog não trata da sobrepartilha.
 DATA DA SUGESTÃO: 2026-12-13
 ---
+FRENTE: VIII - Divórcio e família
+TEMA: Pensão Para Ex-Mulher ou Ex-Marido Tem Prazo? O Que o STJ Decide Sobre Alimentos Entre Ex-Cônjuges (2026)
+PALAVRA-CHAVE: pensão para ex-cônjuge
+DECISÃO DO LEITOR: pago (ou recebo) pensão do ex-cônjuge: até quando ela dura e quando dá para pedir o fim ou a revisão?
+VIABILIDADE: FAVORÁVEL E CONSOLIDADA. Jurisprudência do STJ: alimentos entre ex-cônjuges são fixados, em regra, com termo certo, suficiente para a volta ao mercado de trabalho; prazo indeterminado só em situações excepcionais (incapacidade permanente, idade avançada, impossibilidade de reinserção). Ex.: REsp 2.138.877/MG (3ª Turma, citado por fonte secundária - conferir). A 3ª Turma também admitiu revisar ou exonerar pensão "vitalícia" fixada em escritura quando mudam as circunstâncias (notícia de 08/2026 - localizar o recurso). NÃO citar o AgInt no AREsp 2.060.642/SP: não foi confirmado. Caminho: ação de exoneração ou revisão; acordo. Serve aos dois lados (quem paga e quem recebe).
+BASE JURÍDICA: Código Civil, arts. 1.694, 1.699 e 1.708; jurisprudência do STJ sobre alimentos transitórios - conferir no STJ antes de citar. Tom sóbrio. Linkar "Revisão de Pensão Alimentícia Com Renda Variável", "Execução de Alimentos Pensão Atrasada" e a página /advogada-divorcio-juiz-de-fora.
+GATILHO: A/B - decisões recentes do STJ sobre o prazo dos alimentos entre ex-cônjuges (2026); o blog não trata do tema.
+DATA DA SUGESTÃO: 2026-12-26
+---
+FRENTE: VIII - Divórcio e família
+TEMA: Contrato de Namoro Protege o Patrimônio? Quando Ele Vale e Quando o Relacionamento Vira União Estável (2026)
+PALAVRA-CHAVE: contrato de namoro
+DECISÃO DO LEITOR: tenho patrimônio e estou num relacionamento sério: vale a pena fazer um contrato de namoro, ou seria melhor um contrato de união estável com separação de bens?
+VIABILIDADE: FAVORÁVEL, COM RESSALVA. O STJ distingue namoro (inclusive o "namoro qualificado") de união estável pela intenção atual de constituir família (REsp 1.454.643/RJ, 3ª Turma, rel. Min. Marco Aurélio Bellizze, 2015 - conferir a ementa no STJ). O contrato de namoro é aceito como prova da intenção, mas a realidade do relacionamento prevalece: se houver convivência pública, contínua e duradoura com objetivo de família, a união estável pode ser reconhecida mesmo com contrato. Alternativa mais segura quando a relação evolui: contrato de união estável com regime de separação (Código Civil, art. 1.725). Não ensinar a esconder patrimônio.
+BASE JURÍDICA: Código Civil, arts. 1.723 e 1.725; REsp 1.454.643/RJ - conferir; decisões de TJs sobre validade do contrato de namoro (ex.: TJPR, citada em notícia - localizar). Público: quem tem patrimônio, inclusive pessoas mais velhas e com filhos de relações anteriores. Linkar "Dissolução de União Estável, Partilha de Bens e Contrato" e "Pacto Antenupcial e Separação Total de Bens" e a página /advogada-divorcio-juiz-de-fora.
+GATILHO: B - lacuna competitiva: tema com destaque no Google (CNBSP, ConJur 2026); o blog não tem post; leva naturalmente à contratação do serviço preventivo.
+DATA DA SUGESTÃO: 2026-12-26
+---
+FRENTE: VIII - Divórcio e família
+TEMA: Dívidas do Casal no Divórcio: Quem Paga o Empréstimo, o Financiamento e o Cartão Depois da Separação (2026)
+PALAVRA-CHAVE: dívidas no divórcio
+DECISÃO DO LEITOR: estou me divorciando e existem dívidas no nome de um ou dos dois: quem paga, entram na partilha e como me proteger de cobrança por dívida que não fiz?
+VIABILIDADE: FAVORÁVEL. STJ, 3ª Turma, REsp 2.195.589 (rel. Min. Nancy Andrighi, noticiado pelo IBDFAM): dívidas contraídas durante o casamento em comunhão parcial obrigam os dois cônjuges, e cabe a quem não participou do negócio provar que a dívida não beneficiou a família - conferir o inteiro teor e se a tese vale também para a partilha entre ex-cônjuges ou só para a cobrança pelo credor. Na partilha, os TJs exigem prova de que a dívida reverteu em benefício da família (TJMG, citado em fonte secundária - localizar). A partilha não muda o contrato com o banco: quem assinou continua respondendo perante o credor. No Google, o topo para o tema é de sites de Portugal, com outra lei: oportunidade.
+BASE JURÍDICA: Código Civil, arts. 1.643, 1.644, 1.659, III e IV, 1.663 e 1.664; REsp 2.195.589 - conferir no STJ (buscar "REsp 2195589"). Linkar "Partilha de Bens no Divórcio", "Ocultação de Bens no Divórcio" e a página /advogada-divorcio-juiz-de-fora.
+GATILHO: B - lacuna competitiva + decisão recente do STJ sobre dívidas na comunhão parcial; o blog não trata de dívidas na partilha.
+DATA DA SUGESTÃO: 2026-12-26
+---
+FRENTE: VIII - Divórcio e família
+TEMA: Guarda Compartilhada e Pensão: Como Funciona na Prática e Quando a Guarda Não Pode Ser Compartilhada (2026)
+PALAVRA-CHAVE: guarda compartilhada
+DECISÃO DO LEITOR: vamos nos separar e temos filhos: como fica a guarda, a convivência e a pensão, e o que muda se houver risco para a criança?
+VIABILIDADE: FAVORÁVEL. A guarda compartilhada é a regra do Código Civil (arts. 1.583 e 1.584, § 2º); a Lei 14.713/2023 impede a guarda compartilhada quando há elementos de risco de violência doméstica ou familiar - conferir o texto atual no normas.leg.br. Guarda compartilhada não elimina a pensão (jurisprudência do STJ - localizar precedente). Tom sóbrio, centrado no interesse da criança, sem estimular disputa nem instrumentalizar os filhos; em caso de violência, orientar a buscar proteção (190, 180, Delegacia).
+BASE JURÍDICA: Código Civil, arts. 1.583, 1.584 e 1.589; Lei 14.713/2023; Lei 13.058/2014; ECA - conferir. Linkar "Como Fazer Divórcio", "Revisão de Pensão Alimentícia" e a página /advogada-divorcio-juiz-de-fora.
+GATILHO: B - lacuna competitiva: o blog não tem nenhum post sobre guarda.
+DATA DA SUGESTÃO: 2026-12-26
+---

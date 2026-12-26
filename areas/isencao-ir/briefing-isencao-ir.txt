@@ -8,15 +8,6 @@ GATILHO: B - lacuna competitiva: escritórios concorrentes (Barbieri, Garrastazu
 DATA DA SUGESTÃO: 2026-12-26
 ---
 FRENTE: I - Isenção de Imposto de Renda por doença grave
-TEMA: Pensão de Filho com Deficiência Intelectual ou Autismo Paga Imposto de Renda? O Que Diz a Lei 8.687/93 e Como Recuperar os Últimos 5 Anos (2026)
-PALAVRA-CHAVE: isenção de imposto de renda deficiência intelectual
-DECISÃO DO LEITOR: meu filho (ou familiar) com deficiência intelectual ou autismo recebe pensão do INSS ou de previdência privada: o imposto descontado é devido e dá para recuperar?
-VIABILIDADE: FAVORÁVEL, COM LIMITE. Pela Lei 7.713/1988 não há isenção para autismo ou deficiência (fora do rol, Tema 250/STJ). Mas a Lei 8.687/1993, art. 1º (texto oficial conferido no normas.leg.br em 26/12/2026), exclui dos rendimentos tributáveis a pensão, o pecúlio, o montepio e o auxílio do regime de previdência social ou de previdência privada recebidos por "deficientes mentais" - definidos no parágrafo único como quem tem funcionamento intelectual subnormal com origem no período de desenvolvimento, associado à deterioração do comportamento adaptativo. Art. 2º: não vale para outras rendas. O autismo só se enquadra quando há deficiência intelectual comprovada em laudo; não foi encontrada decisão específica sobre autismo (cautela no texto). A Receita exige laudo com diagnóstico específico (Solução de Consulta citada em fonte secundária - confirmar). Confirmar também que a lei segue vigente e o artigo correspondente no regulamento do IR (Decreto 9.580/2018). Caso típico: filho maior com deficiência intelectual que recebe pensão por morte. Alienação mental (Lei 7.713, art. 6º, XIV) segue valendo para aposentados e pensionistas.
-BASE JURÍDICA: Lei 8.687/1993, arts. 1º e 2º; Lei 7.713/1988, art. 6º, XIV e XXI; Decreto 9.580/2018 (RIR) - confirmar; CTN, arts. 165 e 168 (restituição de 5 anos). Leitor: pais e responsáveis. Linkar "BPC/LOAS para Autismo" e "Isenção de Imposto de Renda por Alienação Mental" e a página /isencao-de-ir.
-GATILHO: B - lacuna competitiva: "autismo isenção imposto de renda" e "isenção imposto de renda pcd" têm 100–1 mil buscas/mês com concorrência baixa (Google Ads, 11/11/2026); a Lei 8.687/1993 é pouco explorada pelos concorrentes.
-DATA DA SUGESTÃO: 2026-12-26
----
-FRENTE: I - Isenção de Imposto de Renda por doença grave
 TEMA: Pensionista com Doença Grave Tem Isenção de Imposto de Renda? Como Pedir e Recuperar os Últimos 5 Anos (2026)
 PALAVRA-CHAVE: pensionista com doença grave isenção de imposto de renda
 DECISÃO DO LEITOR: recebo pensão por morte e tenho uma doença grave: a pensão pode deixar de pagar imposto e dá para recuperar o que foi descontado?

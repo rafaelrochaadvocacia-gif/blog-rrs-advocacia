@@ -70,9 +70,9 @@ Divergências com a skill `artigos-juridicos-seo` (vale a tabela acima):
 ## 3. Esqueleto (a ordem é fixa; os títulos abaixo são só exemplos, redija os seus)
 
 ```
-[Imagem de capa no topo do corpo — alt text = palavra-chave]
 _Por Dr./Dra. <autor>, <qualificação> – OAB/MG <número>._          ← assinatura, em itálico
 Parágrafo 1: pergunta-dor + "A boa notícia é que..." com a palavra-chave exata
+[Imagem de capa, tamanho reduzido — alt text = palavra-chave]       ← desde 26/12/2026
 Parágrafo 2: "Este artigo foi escrito para <persona>..." + o que o texto cobre
 [Sumário nativo do Wix — nó TOC — SEM nenhum título antes dele]
 ## <Tema>: O Que Diz a Lei / O Que É <tema>           ← definição + base legal
@@ -259,8 +259,10 @@ com outros advogados e casos reais identificáveis.
   `isenção-de-imposto-de-renda-para-tuberculose-ativa`. É o formato que o Assistente de SEO do Wix
   exige (sem acentos, ele acusa "Adicione a palavra-chave de foco ao slug do URL"). Os posts publicados
   já usam slug acentuado.
-- **Imagem dentro do artigo:** a capa entra também como imagem entre o título e a assinatura, com o
-  texto alternativo igual à palavra-chave. Sem ela, o Assistente de SEO acusa "Adicione uma imagem ou
+- **Imagem dentro do artigo:** a capa entra também como imagem **logo depois do 1º parágrafo da
+  introdução** (desde 26/12/2026; antes ficava entre o título e a assinatura), em tamanho reduzido
+  ("SMALL"), com o texto alternativo igual à palavra-chave. O texto aparece primeiro e a página abre mais
+  rápido. Sem ela, o Assistente de SEO acusa "Adicione uma imagem ou
   vídeo" (prioridade alta). A "imagem de capa" do post, sozinha, só aparece no feed.
 - **JSON-LD Article** com o autor certo (só 1 dos 30 publicados estava sem). O Wix gera sozinho os
   esquemas HowTo e FAQPage.

@@ -72,8 +72,8 @@ Divergências com a skill `artigos-juridicos-seo` (vale a tabela acima):
 ```
 _Por Dr./Dra. <autor>, <qualificação> – OAB/MG <número>._          ← assinatura, em itálico
 Parágrafo 1: pergunta-dor + "A boa notícia é que..." com a palavra-chave exata
-[Imagem de capa, tamanho reduzido — alt text = palavra-chave]       ← desde 26/12/2026
 Parágrafo 2: "Este artigo foi escrito para <persona>..." + o que o texto cobre
+[Imagem de capa, tamanho reduzido — alt text = palavra-chave]       ← fim da introdução, antes do Sumário (desde 26/12/2026)
 [Sumário nativo do Wix — nó TOC — SEM nenhum título antes dele]
 ## <Tema>: O Que Diz a Lei / O Que É <tema>           ← definição + base legal
 ## Quem Tem Direito / Requisitos                       ← listas curtas
@@ -259,8 +259,8 @@ com outros advogados e casos reais identificáveis.
   `isenção-de-imposto-de-renda-para-tuberculose-ativa`. É o formato que o Assistente de SEO do Wix
   exige (sem acentos, ele acusa "Adicione a palavra-chave de foco ao slug do URL"). Os posts publicados
   já usam slug acentuado.
-- **Imagem dentro do artigo:** a capa entra também como imagem **logo depois do 1º parágrafo da
-  introdução** (desde 26/12/2026; antes ficava entre o título e a assinatura), em tamanho reduzido
+- **Imagem dentro do artigo:** a capa entra também como imagem **no fim da introdução, logo antes do
+  Sumário** (desde 26/12/2026; antes ficava entre o título e a assinatura), em tamanho reduzido
   ("SMALL"), com o texto alternativo igual à palavra-chave. O texto aparece primeiro e a página abre mais
   rápido. Sem ela, o Assistente de SEO acusa "Adicione uma imagem ou
   vídeo" (prioridade alta). A "imagem de capa" do post, sozinha, só aparece no feed.

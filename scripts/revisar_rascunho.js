@@ -726,15 +726,18 @@ async function () {
     });
     check("F3", "AVISO", paragrafos.length === 0 || justificados.length / paragrafos.length >= 0.9,
       "Parágrafos justificados (90%+)", justificados.length + " de " + paragrafos.length);
-    // Desde 26/12/2026 a imagem fica logo depois do 1º parágrafo da introdução (antes ficava no topo).
-    // Aceita a imagem nos primeiros 12 nós; avisa se ela vier antes do 1º parágrafo.
-    const idxImg = nodes.slice(0, 12).findIndex(n => n.type === "IMAGE");
+    // Desde 26/12/2026 a imagem fica no fim da introdução, logo antes do Sumário (antes ficava no topo).
+    const idxH2 = nodes.findIndex(n => n.type === "HEADING");
+    const limiteImg = idxH2 >= 0 ? idxH2 : nodes.length;
+    const idxImg = nodes.slice(0, limiteImg).findIndex(n => n.type === "IMAGE");
     const imagemTopo = idxImg >= 0 ? nodes[idxImg] : null;
     const idxPrimeiroPar = nodes.findIndex(n => n.type === "PARAGRAPH" && textoDe(n).length > 60 && !/OAB/.test(textoDe(n).slice(0, 120)));
-    const posOk = imagemTopo && idxPrimeiroPar >= 0 && idxImg > idxPrimeiroPar;
+    const idxToc = nodes.findIndex(n => n.type === "TOC");
+    const soVazios = (de, ate) => nodes.slice(de, ate).every(n => n.type === "PARAGRAPH" && !textoDe(n).trim());
+    const posOk = imagemTopo && idxPrimeiroPar >= 0 && idxImg > idxPrimeiroPar && (idxToc < 0 || (idxToc > idxImg && soVazios(idxImg + 1, idxToc)));
     check("F4", "AVISO", imagemTopo && posOk && contem((imagemTopo.imageData && imagemTopo.imageData.altText) || "", kw),
-      "Imagem de capa logo depois do 1º parágrafo, com alt text contendo a palavra-chave",
-      imagemTopo ? (posOk ? "" : "A imagem está antes do 1º parágrafo; mova para depois dele. ") + "Alt atual: \"" + (imagemTopo.imageData.altText || "") + "\"" : "Sem imagem no início do artigo");
+      "Imagem de capa no fim da introdução, logo antes do Sumário, com alt text contendo a palavra-chave",
+      imagemTopo ? (posOk ? "" : "A imagem não está logo antes do Sumário (depois da introdução); mova para lá. ") + "Alt atual: \"" + (imagemTopo.imageData.altText || "") + "\"" : "Sem imagem na introdução");
     const capa = post.media && (post.media.wixMedia || post.media.embedMedia);
     check("F5", "AVISO", !!capa, "Imagem de capa do post definida (aparece no feed)", "Defina a capa nas Configurações do post");
 

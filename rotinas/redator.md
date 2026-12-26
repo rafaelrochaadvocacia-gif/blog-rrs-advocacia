@@ -255,14 +255,15 @@ Indexação permitida. Excerpt = meta description.
 4. **Definir como imagem de capa do post** (aparece no feed do blog): PATCH
    `https://www.wixapis.com/blog/v3/draft-posts/{id}`, sem `action`, com
    `{"draftPost": {"id": "<id>", "memberId": "<memberId>", "media": {"wixMedia": {"image": {"id": "<file.id>"}}, "displayed": true, "custom": true}}}`.
-5. **Imagem dentro do artigo, logo depois do 1º parágrafo da introdução** (regra do Rafael de
-   26/12/2026: o texto aparece primeiro e a página abre mais rápido; sem imagem no corpo, o Assistente de
-   SEO acusa "Adicione uma imagem ou vídeo", e a capa do post sozinha não aparece no corpo). Ordem do
-   início do artigo: **assinatura → 1º parágrafo (com a palavra-chave) → imagem → 2º parágrafo → Sumário**.
+5. **Imagem dentro do artigo, no fim da introdução, logo antes do Sumário** (regra do Rafael de
+   26/12/2026: o texto aparece primeiro, a página abre mais rápido e a imagem separa a introdução do
+   Sumário; sem imagem no corpo, o Assistente de SEO acusa "Adicione uma imagem ou vídeo", e a capa do
+   post sozinha não aparece no corpo). Ordem do início do artigo:
+   **assinatura → parágrafos da introdução (o 1º com a palavra-chave) → imagem → Sumário → 1º H2**.
    Leia o rascunho (`GET .../draft-posts/{id}?fieldsets=RICH_CONTENT`), remova os parágrafos vazios do
-   início e envie, num PATCH sem `action`, o richContent completo com este nó **depois do 1º parágrafo da
-   introdução**, separado por exatamente **um** parágrafo vazio antes e um depois (formato confirmado no
-   schema do Wix; `SMALL` exibe a imagem reduzida, para não ocupar a tela inteira do celular):
+   início e envie, num PATCH sem `action`, o richContent completo com este nó **imediatamente antes do nó
+   TOC**, separado por exatamente **um** parágrafo vazio antes e um depois (formato confirmado no schema do
+   Wix; `SMALL` exibe a imagem reduzida, para não ocupar a tela inteira do celular):
 
    ```json
    { "type": "IMAGE", "nodes": [], "imageData": {
@@ -271,8 +272,8 @@ Indexação permitida. Excerpt = meta description.
        "altText": "<palavra-chave>" } }
    ```
 
-   Nunca coloque a imagem antes da assinatura nem antes do 1º parágrafo. A capa vertical continua sendo a
-   imagem de capa do post (feed e redes); só a exibição no corpo é reduzida.
+   Nunca coloque a imagem antes da assinatura, no meio da introdução ou depois do Sumário. A capa vertical
+   continua sendo a imagem de capa do post (feed e redes); só a exibição no corpo é reduzida.
 
 ### P8. Revisão automática e snapshot
 
@@ -318,7 +319,7 @@ agendado e que a data gravada é a pedida. Se o agendamento falhar, deixe como r
 
 ### P9. Capa (conferência)
 
-A capa já foi gerada, enviada e definida no P7. Confirme que os avisos F4 (imagem depois do 1º parágrafo) e F5
+A capa já foi gerada, enviada e definida no P7. Confirme que os avisos F4 (imagem no fim da introdução, antes do Sumário) e F5
 (capa do post) do revisor não aparecem. O arquivo também fica em `areas/<ÁREA>/capas/`.
 
 ### P10. Arquivar capas e calibração (SEMPRE, mesmo sem artigo novo)

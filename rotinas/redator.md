@@ -100,6 +100,9 @@ https://www.rochaesantosadvocacia.com.br/practice-areas e use `paginaServicoExtr
 Abra o arquivo de pautas da ÁREA. Os blocos são separados por linhas `---`, com os campos
 FRENTE, TEMA, PALAVRA-CHAVE, DECISÃO DO LEITOR, BASE JURÍDICA, GATILHO e DATA DA SUGESTÃO
 (DECISÃO DO LEITOR pode faltar em pautas antigas: nesse caso, defina você mesmo antes de escrever).
+**VIABILIDADE** (quando houver) resume a base legal, a posição da jurisprudência e a prova que decide. Se
+ela disser "dividida", o texto mostra isso com honestidade (o que pesa a favor, o que pesa contra e qual
+prova costuma decidir), sem prometer resultado. Confira os precedentes citados antes de usá-los.
 **DECISÃO DO LEITOR** é o que o leitor quer decidir ao terminar o artigo (ex.: "vale a pena entrar
 na Justiça para recuperar os 5 anos?"). O texto inteiro é escrito para ajudá-lo nessa decisão.
 

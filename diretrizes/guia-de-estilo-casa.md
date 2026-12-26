@@ -440,3 +440,13 @@ fazer. Se a seção só ensina a executar o serviço, ela sai ou vira uma frase.
 O revisor automático avisa (H8) quando o texto acumula 3 ou mais termos de processo sem tradução
 (polo passivo, petição inicial, repetição de indébito, liquidação, competência, litisconsórcio,
 tutela de urgência, latim processual etc.).
+
+## 18. Toda pauta passa por um teste de viabilidade (regra do Rafael, 26/12/2026)
+
+Não adianta escrever sobre um tema que não leva a nenhum caso. Antes de uma pauta entrar na fila, quem a
+propõe (a rotina de pesquisa, a análise de palavras-chave ou uma conversa com o Claude) pesquisa a fundo:
+a base legal, como STJ, STF, TNU e TRFs decidem, inclusive nos casos que não estão literalmente na lei, o
+caminho real (administrativo ou judicial) e a prova que costuma decidir. O resultado vai no campo
+VIABILIDADE da pauta. Jurisprudência contrária sem caminho alternativo: a pauta não entra. Caminho
+diferente do que o tema sugere: a pauta é reformulada para esse caminho (ex.: em vez de "autismo dá
+isenção de IR?", "pensão de filho com deficiência intelectual e a Lei 8.687/1993").

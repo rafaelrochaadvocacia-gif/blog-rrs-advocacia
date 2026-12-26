@@ -107,6 +107,22 @@ Compare os achados dos passos 2 e 3 com o post mais recente de cada frente. Uma 
 - **GATILHO B (lacuna competitiva):** subtema que os concorrentes cobrem e o RRS não, com potencial de
   captação.
 
+**Teste de viabilidade (obrigatório antes de gravar qualquer pauta, regra do Rafael de 26/12/2026).**
+Não basta o tema existir ou ser buscado: o artigo precisa levar a um caso que o escritório pode assumir.
+Para cada pauta candidata, pesquise a fundo e responda:
+1. **Base legal:** qual dispositivo dá (ou nega) o direito? Leia o texto oficial.
+2. **Jurisprudência, inclusive nos casos difíceis:** como STJ, STF, TNU e TRFs (e TJMG, em família) têm
+   decidido, principalmente quando o tema não está literalmente na lei. Exemplo: o AVC não está na lista
+   da isenção de IR, mas a **sequela** pode se enquadrar em "paralisia irreversível e incapacitante"; a
+   jurisprudência é dividida e depende da prova. Classifique: **favorável**, **dividida** ou **contrária**.
+3. **Caminho real para o cliente:** existe um pedido viável, administrativo ou judicial? Qual prova decide?
+   Se a resposta honesta for "em regra não tem direito", **reformule** a pauta para o caminho que existe
+   (ex.: autismo não está na Lei 7.713, mas a Lei 8.687/1993 isenta a pensão de quem tem deficiência
+   intelectual) ou **descarte** a pauta.
+4. **Potencial de cliente:** há procura (buscas, concorrentes no topo do Google) e intenção de contratar?
+Grave o resultado no campo **VIABILIDADE** do bloco. Pauta com jurisprudência **contrária** e sem caminho
+alternativo não entra na fila.
+
 Regras: se a novidade já está no post mais recente, não sugira pauta A para a frente. No máximo 1 pauta
 por frente por semana, somando os dois gatilhos. Nunca invente pauta para preencher: sem novidade nem
 lacuna clara, registre "sem novidade relevante esta semana". Deixe o gatilho explícito em cada pauta.
@@ -130,6 +146,7 @@ TEMA: [título sugerido, 100% voltado ao cliente leigo]
 PALAVRA-CHAVE: [palavra-chave principal de SEO, em frase natural]
 DECISÃO DO LEITOR: [o que o leitor leigo quer decidir ao terminar o artigo]
 CONDIÇÃO: [opcional: fato que precisa estar confirmado em fonte oficial antes de escrever, ex.: tese publicada, texto final no Diário Oficial]
+VIABILIDADE: [base legal; jurisprudência favorável, dividida ou contrária, com os precedentes encontrados; caminho real para o cliente e prova que decide]
 BASE JURÍDICA: [fonte/base jurídica que sustenta o texto]
 GATILHO: [A - novidade jurídica | B - lacuna competitiva] + 1 linha explicando
 DATA DA SUGESTÃO: [AAAA-MM-DD de hoje]

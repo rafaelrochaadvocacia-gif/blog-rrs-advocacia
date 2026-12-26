@@ -44,7 +44,11 @@ o resultado em pautas. Feito em 11/11/2026, a partir da análise de isenção de
    (`POST https://www.wixapis.com/blog/v3/posts/query`, limite 100, paginando) e marque, por grupo de
    termos, se o blog já tem post, tem post antigo (antes de 2025) ou não tem nada. Confira também os
    rascunhos e os blocos já pendentes nos arquivos de pauta, para não duplicar.
-5. **Relatório para o Rafael** (antes de gravar qualquer coisa):
+5. **Teste de viabilidade de cada pauta candidata** (regra do Rafael, 26/12/2026): base legal, como a
+   jurisprudência decide inclusive nos casos difíceis, caminho real para o cliente e prova que decide (ver
+   `rotinas/pesquisa-monitoramento.md`, passo 4). Volume alto de busca não salva pauta sem caminho jurídico:
+   reformule para o caminho que existe ou descarte.
+6. **Relatório para o Rafael** (antes de gravar qualquer coisa):
    - tabela por frente com os grupos de termos, faixa de volume, concorrência, lance e situação no blog;
    - os termos com intenção de contratar, com o lance;
    - de 4 a 8 pautas sugeridas, ordenadas por intenção de contratar e volume, cada uma com título para
@@ -53,7 +57,7 @@ o resultado em pautas. Feito em 11/11/2026, a partir da análise de isenção de
    - posts antigos que valem ser atualizados em vez de criar post novo (evite dois posts disputando a
      mesma busca);
    - o que ficou fora e por quê.
-6. **Só depois da aprovação do Rafael**, acrescente as pautas ao fim do arquivo de pauta da área, no
+7. **Só depois da aprovação do Rafael**, acrescente as pautas ao fim do arquivo de pauta da área, no
    formato do `rotinas/pesquisa-monitoramento.md` (FRENTE, TEMA, PALAVRA-CHAVE, DECISÃO DO LEITOR,
    BASE JURÍDICA com "confirmar na pesquisa", GATILHO B com os números do Ads, DATA DA SUGESTÃO), sem
    apagar blocos existentes. Commit e push direto na `main` (autorizado pelo Rafael), com as linhas de

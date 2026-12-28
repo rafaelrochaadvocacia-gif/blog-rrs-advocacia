@@ -1,0 +1,23 @@
+{
+  "postId": "d5e5127d-d4f1-4a62-9e71-41b89446d8eb",
+  "status": "APROVADO",
+  "nota": 100,
+  "verificacoes": 59,
+  "aprovadas": 59,
+  "bloqueios": [],
+  "avisos": [],
+  "estatisticas": {
+    "palavras": 2357,
+    "variacaoRitmoFrases": 0.51,
+    "viciosIA": 0,
+    "formulasDaCasa": ["Em linguagem clara", "Na prática"],
+    "palavrasRepetidasDeArtigosRecentes": 58,
+    "h2": 12,
+    "perguntasFaq": 7,
+    "linksInternos": 4,
+    "ocorrenciasPalavraChave": 4,
+    "citacoesJuridicas": 4
+  },
+  "observacao": "1ª rodada: REPROVADO por C1 (botão duplicado inserido pelo conversor); corrigido e reaprovado na 2ª rodada.",
+  "agendadoPara": "2026-12-30T12:00:00Z"
+}

@@ -1,11 +1,3 @@
-FRENTE: V - Auxílio-acidente (INSS)
-TEMA: Aposentadoria por Invalidez Depois da Reforma: Por Que o Valor Ficou em 60% e Quando Ele Pode Chegar a 100% (2026)
-PALAVRA-CHAVE: cálculo da aposentadoria por invalidez
-DECISÃO DO LEITOR: o valor da minha aposentadoria por incapacidade está certo, ou a minha doença pode ter origem no trabalho e mudar o cálculo para 100%?
-BASE JURÍDICA: STF, Tema 1.300 de repercussão geral (RE 1.469.150) - constitucionalidade do cálculo da aposentadoria por incapacidade permanente da EC 103/2019 (60% da média + 2% por ano acima de 20 anos de contribuição; 100% só em acidente de trabalho, doença profissional ou do trabalho), mesmo em doenças graves - conferir data do julgamento, tese e efeitos no portal do STF (portal.stf.jus.br); EC 103/2019, art. 26, §§ 2º e 3º; Lei 8.213/1991, arts. 19 a 21 (acidente do trabalho e doenças equiparadas) - ler no normas.leg.br. Ângulo para o leitor: muita gente com doença grave acha que tem direito a 100%; o caminho legítimo é verificar se a incapacidade tem origem no trabalho. Sem prometer revisão. Linkar o post de isenção de IR para aposentados por doença grave e a página /advogado-auxilio-acidente.
-GATILHO: A - novidade jurídica: Tema 1.300/STF confirmou o cálculo (levantamento de notícias do Rafael, 13/12/2026); o blog não tem post sobre o cálculo da aposentadoria por incapacidade.
-DATA DA SUGESTÃO: 2026-12-13
----
 FRENTE: IV - BPC/LOAS
 TEMA: Prazo de 10 Anos Para Revisar a Aposentadoria: O Que o STJ Decidiu e Por Que o Pedido no INSS Não Segura o Prazo (2026)
 PALAVRA-CHAVE: prazo para revisão de aposentadoria

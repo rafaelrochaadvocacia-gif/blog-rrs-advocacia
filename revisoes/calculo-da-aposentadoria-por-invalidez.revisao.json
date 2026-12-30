@@ -1,0 +1,32 @@
+{
+  "status": "APROVADO",
+  "nota": 100,
+  "postId": "62a3c602-3d73-4199-9330-cac3972f6fe2",
+  "titulo": "Cálculo da Aposentadoria por Invalidez: Por Que o Valor Ficou em 60% e Quando Ele Pode Chegar a 100% (2026)",
+  "situacaoNoWix": "UNPUBLISHED",
+  "estatisticas": {
+    "palavras": 2786,
+    "variacaoRitmoFrases": 0.57,
+    "viciosIA": 0,
+    "formulasDaCasa": [
+      "Em linguagem clara",
+      "Na prática"
+    ],
+    "palavrasRepetidasDeArtigosRecentes": 55,
+    "h2": 11,
+    "perguntasFaq": 7,
+    "linksInternos": 4,
+    "ocorrenciasPalavraChave": 5,
+    "citacoesJuridicas": 4
+  },
+  "bloqueios": [],
+  "avisos": [],
+  "citacoesDetectadas": [
+    "Lei 8.213/1991",
+    "Tema 1.300",
+    "Emenda Constitucional 103/2019",
+    "RE 1.469.150"
+  ],
+  "verificacoes": 59,
+  "aprovadas": 59
+}

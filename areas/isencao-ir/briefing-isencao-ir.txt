@@ -1,13 +1,4 @@
 FRENTE: I - Isenção de Imposto de Renda por doença grave
-TEMA: Sequela de AVC Dá Isenção de Imposto de Renda? Quando a Paralisia Dá Direito e Como Comprovar (2026)
-PALAVRA-CHAVE: avc isenção de imposto de renda
-DECISÃO DO LEITOR: tive (ou meu familiar teve) um AVC e ficou com sequela: a aposentadoria pode deixar de pagar imposto e dá para recuperar os últimos 5 anos?
-VIABILIDADE: DIVIDIDA. O AVC não está no rol do art. 6º, XIV, da Lei 7.713/1988 (lista taxativa, Tema 250/STJ); o direito vem da SEQUELA quando ela se enquadra em doença da lista, sobretudo "paralisia irreversível e incapacitante" (hemiplegia ou hemiparesia grave e permanente), e às vezes alienação mental (demência vascular) ou cegueira. Jurisprudência dividida: há decisão do TRF2 concedendo com laudo neurológico de sequela irreversível e decisões do TRF3 e do TRF4 negando quando a hemiparesia veio sem prova de irreversibilidade e incapacidade (levantamento de 26/12/2026; localizar e conferir os acórdãos nos sites dos tribunais antes de citar). Prova que decide: laudo neurológico com irreversibilidade, grau de incapacidade e dependência de terceiros (Súmula 598/STJ permite laudo particular em juízo; Súmula 627/STJ). Não citar a tese, atribuída ao STJ por um escritório concorrente, de que não é preciso haver paralisia: não foi encontrada. Tema 1037/STJ: só proventos de aposentadoria, reforma e pensão.
-BASE JURÍDICA: Lei 7.713/1988, art. 6º, XIV e XXI; Lei 9.250/1995, art. 30; Tema 250/STJ (REsp 1.116.620/BA); Súmulas 598 e 627/STJ; Tema 1037/STJ - conferir tudo. Tom honesto: deixar claro que não basta ter tido AVC. Linkar "Doenças que Dão Direito à Isenção: Lista Completa 2026", "Ação de Isenção de Imposto de Renda por Doença Grave" e a página /isencao-de-ir.
-GATILHO: B - lacuna competitiva: escritórios concorrentes (Barbieri, Garrastazu) ranqueiam com "AVC e isenção de IR"; o blog não tem post; AVC é comum entre aposentados.
-DATA DA SUGESTÃO: 2026-12-26
----
-FRENTE: I - Isenção de Imposto de Renda por doença grave
 TEMA: Pensionista com Doença Grave Tem Isenção de Imposto de Renda? Como Pedir e Recuperar os Últimos 5 Anos (2026)
 PALAVRA-CHAVE: pensionista com doença grave isenção de imposto de renda
 DECISÃO DO LEITOR: recebo pensão por morte e tenho uma doença grave: a pensão pode deixar de pagar imposto e dá para recuperar o que foi descontado?

@@ -1,0 +1,10 @@
+[
+  {"citacao": "Lei 7.713/1988, art. 6º, XIV e XXI", "url": "https://www.planalto.gov.br/ccivil_03/leis/l7713.htm", "obs": "Texto lido em 01/01/2027 via WebFetch (redação da Lei 11.052/2004 para o inciso XIV; inciso XXI sobre pensão)."},
+  {"citacao": "REsp 1.116.620 (lista de moléstias taxativa)", "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/11042021-STJ-define-alcance-da-isencao-tributaria-para-portadores-de-doencas-graves.aspx", "obs": "Notícia oficial do STJ lida em 01/01/2027: Primeira Seção, 2010, relator Luiz Fux."},
+  {"citacao": "Súmula 598/STJ", "url": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=SUMU&livre=sumula+598", "obs": "Enunciado conferido em pesquisa de 01/01/2027 em páginas do STJ."},
+  {"citacao": "Súmula 627/STJ", "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?sumula=627", "obs": "Enunciado conferido em pesquisa de 01/01/2027 em páginas do STJ."},
+  {"citacao": "Tema 1037/STJ", "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/Isencao-de-IR-para-aposentados-com-doenca-grave-nao-se-estende-a-trabalhadores-ativos.aspx", "obs": "Notícia oficial do STJ lida em 01/01/2027 (REsp 1814919 e 1836091, Primeira Seção)."},
+  {"citacao": "Código Tributário Nacional, art. 168", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm", "obs": "Caput (prazo de 5 anos) lido em 01/01/2027 no Planalto."},
+  {"citacao": "Lei 15.270/2025", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026", "obs": "Página da Receita Federal lida em 01/01/2027: tabela mensal de 2026 e redução até R$ 5.000 / R$ 7.350."},
+  {"citacao": "Receita Federal - tabela mensal do IRPF 2026", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026", "obs": "Faixas e alíquotas usadas na simulação, lidas em 01/01/2027."}
+]
